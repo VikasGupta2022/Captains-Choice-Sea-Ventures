@@ -12,7 +12,7 @@
       "badge": "⚡ Bestseller • 20 Mins",
       "vessel_type": "Private Boat • Up to 8 Guests",
       "specs": ["⚡ Twin-Engine", "👥 Max 6–8 Pax", "🧳 Luggage Included"],
-      "image": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166?auto=format&fit=crop&w=1000&q=80"
+      "image": "/static/images/route-mandwa.jpg"
     },
     {
       "id": "mandwa-gateway",
@@ -26,7 +26,7 @@
       "badge": "⚡ Express Return",
       "vessel_type": "Private Boat • Up to 8 Guests",
       "specs": ["⚡ Twin-Engine", "👥 Max 6–8 Pax", "🧳 Luggage Included"],
-      "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1000&q=80"
+      "image": "/static/images/route-return.jpg"
     },
     {
       "id": "gateway-elephanta",
@@ -40,7 +40,7 @@
       "badge": "🏛️ Heritage Tour",
       "vessel_type": "Private Boat • Up to 12 Guests",
       "specs": ["⚡ Twin-Engine", "👥 Max 12 Pax", "🏛️ Wait Time Included"],
-      "image": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1000&q=80"
+      "image": "/static/images/route-elephanta.jpg"
     },
     {
       "id": "mumbai-harbour-cruise",
@@ -54,7 +54,7 @@
       "badge": "🌅 Golden Hour Special",
       "vessel_type": "Private Boat • Up to 12 Guests",
       "specs": ["🌅 Golden Hour", "👥 Up to 12 Pax", "🎵 Sound System"],
-      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
+      "image": "/static/images/route-cruise.jpg"
     }
   ],
   "boats": [

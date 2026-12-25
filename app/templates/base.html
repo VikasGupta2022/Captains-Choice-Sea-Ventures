@@ -6,251 +6,79 @@
     <title>{% block title %}{{ app_name }}{% endblock %} | Mumbai to Mandwa & Marine Charters</title>
     <meta name="description" content="Book private speedboats from Gateway of India to Mandwa (Alibaug in 18-20 mins), Elephanta Caves, and Mumbai harbour sunset cruises.">
 
-    <!-- Fonts: Plus Jakarta Sans & Outfit -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Tailwind CSS with Custom Maritime Tokens -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        navy: {
-                            800: '#0E2238',
-                            900: '#0B192C', // Deep Maritime Navy
-                            950: '#060E18',
-                        },
-                        oceanCyan: {
-                            500: '#0284C7', // Ocean Cyan Accent
-                            600: '#0369A1',
-                            700: '#075985',
-                        },
-                        sandGold: {
-                            500: '#D97706', // Subtle Sandstone Gold
-                            600: '#B45309',
-                        },
-                        mint: {
-                            50: '#ECFDF5',
-                            100: '#D1FAE5',
-                            200: '#A7F3D0',
-                            700: '#047857',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        display: ['"Outfit"', 'sans-serif'],
-                    },
-                    boxShadow: {
-                        'soft-card': '0 8px 30px rgb(0, 0, 0, 0.06)',
-                        'soft-lift': '0 14px 35px rgb(0, 0, 0, 0.08)',
-                    }
-                }
-            }
-        }
-    </script>
-
-    <!-- Razorpay Checkout JS SDK -->
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
-
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background-color: #F8FAFC;
-            color: #0F172A;
-            -webkit-tap-highlight-color: transparent;
-        }
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Outfit', sans-serif;
-            letter-spacing: -0.025em;
-        }
-
-        /* Speedboat horizontal glide animation along nautical track */
-        @keyframes boatGlide {
-            0% {
-                left: 8%;
-                transform: translateY(-50%);
-            }
-            46% {
-                left: 78%;
-                transform: translateY(-50%);
-            }
-            50% {
-                left: 78%;
-                transform: translateY(-50%);
-            }
-            96% {
-                left: 8%;
-                transform: translateY(-50%);
-            }
-            100% {
-                left: 8%;
-                transform: translateY(-50%);
-            }
-        }
-
-        /* Directional flip for boat graphics without inverting text pills */
-        @keyframes boatFlip {
-            0%, 46% {
-                transform: scaleX(1);
-            }
-            50%, 96% {
-                transform: scaleX(-1);
-            }
-            100% {
-                transform: scaleX(1);
-            }
-        }
-
-        /* Wake trail pulse animation */
-        @keyframes wakePulse {
-            0%, 100% { opacity: 0.45; transform: scaleX(0.75); }
-            50% { opacity: 0.95; transform: scaleX(1.15); }
-        }
-
-        /* Ocean wave divider subtle 6s loop */
-        @keyframes waveFloat {
-            0% { transform: translateX(0); }
-            50% { transform: translateX(-25px); }
-            100% { transform: translateX(0); }
-        }
-
-        .animate-boat-glide {
-            animation: boatGlide 14s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-        }
-
-        .animate-boat-flip {
-            animation: boatFlip 14s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-        }
-
-        .animate-wake {
-            animation: wakePulse 2s ease-in-out infinite;
-        }
-
-        .animate-wave-drift {
-            animation: waveFloat 6s ease-in-out infinite;
-        }
-
-        /* 3D Floating Animation for Flagship Vessel Showcase */
-        @keyframes vesselFloat {
-            0%, 100% {
-                transform: translateY(0px) rotate(0deg);
-            }
-            50% {
-                transform: translateY(-8px) rotate(-0.5deg);
-            }
-        }
-
-        .animate-vessel-float {
-            animation: vesselFloat 5s ease-in-out infinite;
-        }
-
-        /* Route Selector Pills (Quick Charter Quote) */
-        .route-pill {
-            transition: all 0.2s ease;
-        }
-        .route-pill.active {
-            background-color: #0B192C !important;
-            color: #ffffff !important;
-            border-color: #0B192C !important;
-            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
-        }
-        .route-pill.active:hover {
-            background-color: #0B192C !important;
-            color: #ffffff !important;
-            border-color: #0B192C !important;
-        }
-        .route-pill:not(.active) {
-            background-color: #ffffff !important;
-            color: #334155 !important;
-            border-color: #e2e8f0 !important;
-        }
-        .route-pill:not(.active):hover {
-            background-color: #f1f5f9 !important;
-            color: #0B192C !important;
-            border-color: #cbd5e1 !important;
-        }
-    </style>
+    <!-- Compiled Local Tailwind CSS + Self-Hosted Fonts (Outfit & Plus Jakarta Sans) -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
 
     {% block extra_head %}{% endblock %}
 </head>
 <body class="flex flex-col min-h-screen bg-[#F8FAFC] text-slate-800 antialiased selection:bg-sky-100 selection:text-sky-900">
 
-    <!-- LIVE HARBOUR STATUS STRIP (DESKTOP/TABLET ONLY - HIDDEN ON MOBILE) -->
-    <div class="hidden md:block bg-[#0B192C] text-white text-xs py-2 px-4 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-            <!-- Pulsing Harbour Indicator -->
-            <div class="flex items-center gap-2.5">
-                <span class="relative flex h-2 w-2">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                </span>
-                <span class="font-medium text-slate-200 tracking-normal">
-                    Jetty No. 5 (Apollo Bandar) Open • 🌊 Sea State: Calm • ⏱️ Mandwa Crossing: ~18 Mins
+    <!-- LIVE HARBOUR STATUS STRIP (TABLET & DESKTOP ONLY) -->
+    <div class="hidden md:block bg-[#0B192C] text-white text-[11px] py-2 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center gap-4">
+            <div class="flex items-center gap-2.5 min-w-0">
+                <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
+                <span class="font-medium text-slate-200 truncate">
+                    Jetty No. 5 (Apollo Bandar) Open • Sea State: Calm • Mandwa Crossing: 18–20 Mins
                 </span>
             </div>
 
-            <!-- Soft Mint WhatsApp Pill & Transit Info -->
-            <div class="flex items-center gap-3.5 text-slate-300">
-                <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-950/70 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-900/50 hover:text-emerald-200 text-xs transition-colors active:scale-[0.98]">
-                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
+            <div class="flex items-center gap-3 text-slate-300 flex-shrink-0">
+                <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-950/70 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-900/60 hover:text-emerald-200 transition-colors whitespace-nowrap">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
                     <span>Desk: <strong class="text-white font-semibold">{{ whatsapp_display_phone }}</strong></span>
                 </a>
-                <span class="hidden md:inline text-slate-700">|</span>
-                <span class="hidden md:inline text-slate-400">Gateway ➔ Mandwa in 18 Mins</span>
+                <span class="hidden lg:inline text-slate-700">|</span>
+                <span class="hidden lg:inline text-slate-400 whitespace-nowrap">Daily 6:00 AM – 8:00 PM</span>
             </div>
         </div>
     </div>
 
-    <!-- MAIN NAVIGATION BAR (GLASSMORPHISM) -->
-    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 border-b border-slate-900/5 text-slate-900 transition-all shadow-[0_2px_15px_-3px_rgba(0,0,0,0.04)]">
+    <!-- MAIN NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/95 border-b border-slate-200/80 text-slate-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
                 <!-- Brand Identity -->
-                <a href="/" class="flex items-center gap-3.5 group">
-                    <div class="w-11 h-11 rounded-xl bg-white p-1 shadow-sm border border-slate-200/80 flex items-center justify-center group-hover:scale-105 transition-transform overflow-hidden flex-shrink-0">
+                <a href="/" class="flex items-center gap-3 group flex-shrink-0">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white p-1 border border-slate-200/90 flex items-center justify-center overflow-hidden flex-shrink-0 shadow-sm">
                         <img src="/static/images/logo.jpg" alt="Captain's Choice Logo" class="w-full h-full object-contain">
                     </div>
-                    <div>
-                        <span class="text-lg sm:text-xl font-extrabold tracking-tight font-display text-[#0B192C] block leading-tight">
+                    <div class="leading-tight">
+                        <span class="text-base sm:text-lg xl:text-xl font-extrabold tracking-tight font-display text-[#0B192C] block whitespace-nowrap">
                             CAPTAIN'S <span class="text-[#0284C7]">CHOICE</span>
                         </span>
-                        <span class="text-[10px] text-slate-500 tracking-wider uppercase block font-semibold">Sea Ventures • Jetty 5</span>
+                        <span class="text-[9px] sm:text-[10px] text-slate-500 tracking-[0.14em] uppercase block font-semibold whitespace-nowrap">Sea Ventures • Jetty 5</span>
                     </div>
                 </a>
 
-                <!-- Desktop Navigation Links -->
-                <nav class="hidden md:flex items-center gap-8">
-                    <a href="/" class="text-xs font-semibold uppercase tracking-wider transition-colors {% if active_nav == 'home' %}text-[#0284C7] font-bold border-b-2 border-[#0284C7] pb-1{% else %}text-slate-600 hover:text-[#0B192C]{% endif %}">Home</a>
-                    <a href="/fleet" class="text-xs font-semibold uppercase tracking-wider transition-colors {% if active_nav == 'fleet' %}text-[#0284C7] font-bold border-b-2 border-[#0284C7] pb-1{% else %}text-slate-600 hover:text-[#0B192C]{% endif %}">Our Speedboat</a>
-                    <a href="/#routes" class="text-xs font-semibold uppercase tracking-wider transition-colors text-slate-600 hover:text-[#0B192C]">Routes & Fares</a>
-                    <a href="/#how-it-works" class="text-xs font-semibold uppercase tracking-wider transition-colors text-slate-600 hover:text-[#0B192C]">VIP Boarding</a>
-                    <a href="/#faq" class="text-xs font-semibold uppercase tracking-wider transition-colors text-slate-600 hover:text-[#0B192C]">FAQs</a>
+                <!-- Desktop & Tablet Navigation Links -->
+                <nav class="hidden md:flex items-center gap-4 lg:gap-5 xl:gap-8" aria-label="Primary">
+                    <a href="/" class="text-[11px] xl:text-xs font-semibold uppercase tracking-wider whitespace-nowrap transition-colors {% if active_nav == 'home' %}text-[#0284C7] font-bold border-b-2 border-[#0284C7] pb-1{% else %}text-slate-600 hover:text-[#0B192C]{% endif %}">Home</a>
+                    <a href="/fleet" class="text-[11px] xl:text-xs font-semibold uppercase tracking-wider whitespace-nowrap transition-colors {% if active_nav == 'fleet' %}text-[#0284C7] font-bold border-b-2 border-[#0284C7] pb-1{% else %}text-slate-600 hover:text-[#0B192C]{% endif %}">Our Speedboat</a>
+                    <a href="/#routes" class="text-[11px] xl:text-xs font-semibold uppercase tracking-wider whitespace-nowrap transition-colors text-slate-600 hover:text-[#0B192C]">Routes &amp; Fares</a>
+                    <a href="/#how-it-works" class="text-[11px] xl:text-xs font-semibold uppercase tracking-wider whitespace-nowrap transition-colors text-slate-600 hover:text-[#0B192C]">VIP Boarding</a>
+                    <a href="/#faq" class="text-[11px] xl:text-xs font-semibold uppercase tracking-wider whitespace-nowrap transition-colors text-slate-600 hover:text-[#0B192C]">FAQs</a>
                 </nav>
 
                 <!-- Header Actions (Desktop) -->
-                <div class="hidden lg:flex items-center gap-3">
-                    <!-- WhatsApp Styling (Soft Mint Surface) -->
-                    <a href="{{ whatsapp_default_url }}" target="_blank" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 text-xs font-semibold active:scale-[0.98] transition-all duration-200">
-                        <svg class="w-3.5 h-3.5 fill-[#047857]" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
-                        <span>WhatsApp Desk</span>
+                <div class="hidden lg:flex items-center gap-2.5 flex-shrink-0">
+                    <a href="{{ whatsapp_default_url }}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 xl:px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 text-xs font-semibold whitespace-nowrap transition-colors">
+                        <svg class="w-3.5 h-3.5 fill-[#047857] flex-shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
+                        <span>WhatsApp<span class="hidden xl:inline"> Desk</span></span>
                     </a>
 
-                    <!-- Primary Button (Deep Maritime Navy) -->
-                    <a href="/book" class="bg-[#0B192C] hover:bg-slate-800 text-white font-bold text-xs px-5 py-2.5 rounded-xl shadow-sm hover:shadow active:scale-[0.98] transition-all duration-200 flex items-center gap-1.5">
+                    <a href="/book" class="bg-[#0B192C] hover:bg-slate-800 text-white font-bold text-xs px-4 xl:px-5 py-2.5 rounded-xl shadow-sm transition-colors flex items-center gap-1.5 whitespace-nowrap">
                         <span>Book Speedboat</span>
-                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
                 </div>
 
-                <!-- Mobile Header Right (Book button & Toggle) -->
-                <div class="flex items-center gap-2 md:hidden">
-                    <a href="/book" class="bg-[#0B192C] text-white font-bold text-xs px-3.5 py-2 rounded-lg shadow-sm active:scale-[0.98]">
+                <!-- Mobile & Tablet Compact Right Controls -->
+                <div class="flex items-center gap-2 lg:hidden flex-shrink-0">
+                    <a href="/book" class="bg-[#0B192C] hover:bg-slate-800 text-white font-bold text-xs px-3.5 py-2 rounded-lg shadow-sm whitespace-nowrap transition-colors">
                         Book
                     </a>
-                    <button id="mobileMenuBtn" aria-label="Toggle Menu" class="p-2 text-slate-700 hover:text-[#0B192C] focus:outline-none">
+                    <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-controls="mobileMenu" aria-expanded="false" class="md:hidden p-2 -mr-1 text-slate-700 hover:text-[#0B192C] focus:outline-none">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
                         </svg>
@@ -260,17 +88,17 @@
         </div>
 
         <!-- Mobile Drawer Navigation -->
-        <div id="mobileMenu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 pt-3 pb-6 space-y-3">
-            <a href="/" class="block text-sm font-semibold text-slate-900 py-2 border-b border-slate-100">Home</a>
-            <a href="/fleet" class="block text-sm font-semibold text-slate-900 py-2 border-b border-slate-100">Our Speedboat</a>
-            <a href="/#routes" class="block text-sm font-semibold text-slate-900 py-2 border-b border-slate-100">Routes & Rates</a>
-            <a href="/#how-it-works" class="block text-sm font-semibold text-slate-900 py-2 border-b border-slate-100">VIP Boarding</a>
-            <a href="/#faq" class="block text-sm font-semibold text-slate-900 py-2 border-b border-slate-100">FAQs & Jetty Info</a>
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-1 shadow-lg">
+            <a href="/" class="block text-sm font-semibold text-slate-900 py-2.5 border-b border-slate-100">Home</a>
+            <a href="/fleet" class="block text-sm font-semibold text-slate-900 py-2.5 border-b border-slate-100">Our Speedboat</a>
+            <a href="/#routes" class="block text-sm font-semibold text-slate-900 py-2.5 border-b border-slate-100">Routes &amp; Rates</a>
+            <a href="/#how-it-works" class="block text-sm font-semibold text-slate-900 py-2.5 border-b border-slate-100">VIP Boarding</a>
+            <a href="/#faq" class="block text-sm font-semibold text-slate-900 py-2.5 border-b border-slate-100">FAQs &amp; Jetty Info</a>
 
-            <div class="pt-2 flex flex-col gap-2">
-                <a href="{{ whatsapp_default_url }}" target="_blank" class="w-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold py-2.5 rounded-xl text-center text-xs flex items-center justify-center gap-2">
+            <div class="pt-3 flex flex-col gap-2">
+                <a href="{{ whatsapp_default_url }}" target="_blank" rel="noopener noreferrer" class="w-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold py-2.5 rounded-xl text-center text-xs flex items-center justify-center gap-2">
                     <svg class="w-4 h-4 fill-[#047857]" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
-                    <span>WhatsApp Desk (+91 7506920614)</span>
+                    <span>WhatsApp Desk ({{ whatsapp_display_phone }})</span>
                 </a>
                 <a href="/book" class="w-full bg-[#0B192C] text-white font-bold py-3 rounded-xl text-center text-xs shadow-sm">
                     Instant Speedboat Reservation
@@ -284,54 +112,45 @@
         {% block content %}{% endblock %}
     </main>
 
-    <!-- STICKY BOTTOM ACTION BAR (MOBILE ONLY - HIDDEN ON MD & DESKTOP) -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md bg-white/90 border-t border-slate-200/80 px-4 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] flex items-center justify-between gap-2.5">
-        <!-- Soft Mint WhatsApp Pill -->
-        <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" class="flex-1 bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold py-2.5 px-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 active:scale-[0.98] transition-all">
-            <svg class="w-4 h-4 fill-[#047857]" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
+    <!-- STICKY BOTTOM ACTION BAR (MOBILE ONLY) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md bg-white/95 border-t border-slate-200/90 px-4 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] flex items-center justify-between gap-2.5">
+        <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" rel="noopener noreferrer" class="flex-1 bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold py-2.5 px-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 transition-colors">
+            <svg class="w-4 h-4 fill-[#047857] flex-shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
             <span>WhatsApp</span>
         </a>
 
-        <!-- Call Jetty Desk -->
-        <a href="tel:{{ whatsapp_display_phone }}" aria-label="Call Captain Desk" class="p-2.5 rounded-xl border border-slate-200 text-slate-700 bg-white hover:bg-slate-50 flex items-center justify-center active:scale-[0.98] transition-all shadow-sm">
+        <a href="tel:{{ whatsapp_display_phone }}" aria-label="Call Captain Desk" class="p-2.5 rounded-xl border border-slate-200 text-slate-700 bg-white hover:bg-slate-50 flex items-center justify-center transition-colors shadow-sm">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
         </a>
 
-        <!-- Book Boat Primary Button -->
-        <a href="/book" class="flex-1 bg-[#0B192C] text-white font-bold py-2.5 px-3 rounded-xl text-center text-xs shadow-sm active:scale-[0.98] transition-all flex items-center justify-center gap-1.5">
+        <a href="/book" class="flex-1 bg-[#0B192C] text-white font-bold py-2.5 px-3 rounded-xl text-center text-xs shadow-sm transition-colors flex items-center justify-center gap-1.5">
             <span>Book Boat</span>
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
     </div>
 
     <!-- UNIFIED SHORELINE-TO-DEEP-SEA OCEAN CONTAINER (3-LAYER WAVE + CTA + NAUTICAL HORIZON + FOOTER) -->
     <div class="relative w-full overflow-hidden bg-gradient-to-b from-[#0C4A6E] via-[#0F2942] to-[#07111E] text-white">
-        
-        <!-- 3-LAYER ANIMATED SHORELINE WAVE TRANSITION AT TOP EDGE -->
-        <div class="w-full h-16 sm:h-24 lg:h-28 overflow-hidden leading-none relative bg-white">
-            <svg class="w-full h-full" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Wave Layer 1 (Back/Shallow Water): Soft Sky/Cyan tint with slow horizontal drift animation -->
-                <path d="M0,32 C240,65 480,10 720,42 C960,74 1200,20 1440,48 L1440,120 L0,120 Z" fill="rgba(14, 165, 233, 0.25)" class="animate-[pulse_6s_ease-in-out_infinite]"></path>
-                
-                <!-- Wave Layer 2 (Mid-Tide): Ocean Teal tint offset slightly vertically and horizontally -->
-                <path d="M0,52 C280,18 540,78 820,38 C1100,68 1300,32 1440,62 L1440,120 L0,120 Z" fill="rgba(8, 145, 178, 0.35)"></path>
-                
-                <!-- Wave Layer 3 (Deep Crest): Solid match to top of ocean gradient (#0C4A6E) -->
+
+        <!-- 3-LAYER SHORELINE WAVE TRANSITION AT TOP EDGE -->
+        <div class="w-full h-14 sm:h-20 lg:h-24 overflow-hidden leading-none relative bg-white">
+            <svg class="w-full h-full block" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M0,32 C240,65 480,10 720,42 C960,74 1200,20 1440,48 L1440,120 L0,120 Z" fill="rgba(14, 165, 233, 0.22)" class="animate-shoreline"></path>
+                <path d="M0,52 C280,18 540,78 820,38 C1100,68 1300,32 1440,62 L1440,120 L0,120 Z" fill="rgba(8, 145, 178, 0.32)"></path>
                 <path d="M0,72 C320,32 640,92 960,52 C1200,82 1340,62 1440,76 L1440,120 L0,120 Z" fill="#0C4A6E"></path>
             </svg>
         </div>
 
         {% block pre_footer %}
-        <!-- UPPER WATER LAYER: THE "20-MINUTE ALIBAUG RIDE" CTA (max-w-7xl) -->
+        <!-- UPPER WATER LAYER: CTA -->
         <section class="py-14 lg:py-20 relative z-10 text-center">
-            <!-- Subtle Radial Bioluminescent Water Glow -->
             <div class="absolute inset-0 flex items-center justify-center pointer-events-none" aria-hidden="true">
                 <div class="bg-sky-400/10 blur-3xl rounded-full w-96 h-48 mx-auto"></div>
             </div>
 
             <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
                 <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-white/10 text-sky-200 border border-white/15 backdrop-blur-sm">
-                    <span>🌊 Arabian Sea Express Transfers</span>
+                    <span>Arabian Sea Express Transfers</span>
                 </span>
                 <h2 class="text-3xl sm:text-5xl font-extrabold font-display text-white tracking-tight">
                     Ready for a 20-Minute Alibaug Ride?
@@ -339,43 +158,41 @@
                 <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
                     Glide across Mumbai Harbour aboard our private twin-engine speedboat. Reserve your vessel today or speak directly with our jetty desk on WhatsApp.
                 </p>
-                
+
                 <div class="flex flex-wrap items-center justify-center gap-3.5 pt-3">
-                    <a href="/book" class="bg-white text-[#0B192C] hover:bg-sky-50 font-extrabold px-8 py-3.5 rounded-xl shadow-xl active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm flex items-center gap-2">
+                    <a href="/book" class="bg-white text-[#0B192C] hover:bg-sky-50 font-extrabold px-8 py-3.5 rounded-xl shadow-xl transition-colors text-xs sm:text-sm flex items-center gap-2">
                         <span>Reserve Speedboat Now</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
-                    <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20would%20like%20to%20book%20a%20speedboat%20to%20Mandwa." target="_blank" class="bg-emerald-500/20 border border-emerald-400/30 text-emerald-100 hover:bg-emerald-500/30 font-bold px-7 py-3.5 rounded-xl shadow-lg active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm flex items-center gap-2 backdrop-blur-sm">
+                    <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20would%20like%20to%20book%20a%20speedboat%20to%20Mandwa." target="_blank" rel="noopener noreferrer" class="bg-emerald-500/20 border border-emerald-400/30 text-emerald-100 hover:bg-emerald-500/30 font-bold px-7 py-3.5 rounded-xl shadow-lg transition-colors text-xs sm:text-sm flex items-center gap-2 backdrop-blur-sm">
                         <svg class="w-4 h-4 fill-[#34D399]" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
-                        <span>WhatsApp (+91 7506920614)</span>
+                        <span>WhatsApp ({{ whatsapp_display_phone }})</span>
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- NAUTICAL HORIZON DIVIDER (CONNECTING CTA TO FOOTER LINKS) -->
+        <!-- NAUTICAL HORIZON DIVIDER -->
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 my-4">
             <div class="relative flex items-center justify-center">
-                <!-- 1px horizontal gradient line -->
                 <div class="w-full h-[1px] bg-gradient-to-r from-transparent via-sky-400/30 to-transparent"></div>
-                <!-- Centered pill badge -->
-                <div class="absolute px-4 py-1 rounded-full bg-[#0B2136] border border-sky-400/20 shadow-md">
-                    <span class="text-sky-300/80 text-[10px] sm:text-[11px] font-mono tracking-widest uppercase font-semibold flex items-center gap-1.5 whitespace-nowrap">
+                <div class="absolute px-3 sm:px-4 py-1 rounded-full bg-[#0B2136] border border-sky-400/20 shadow-md max-w-[calc(100%-2rem)]">
+                    <span class="text-sky-300/85 text-[9px] sm:text-[11px] font-mono tracking-widest uppercase font-semibold flex items-center gap-1.5 whitespace-nowrap">
                         <span>⚓ 18.9220° N, 72.8347° E</span>
-                        <span class="text-sky-400/40">•</span>
-                        <span>MUMBAI HARBOUR TO MANDWA</span>
+                        <span class="hidden sm:inline text-sky-400/40">•</span>
+                        <span class="hidden sm:inline">MUMBAI HARBOUR TO MANDWA</span>
                     </span>
                 </div>
             </div>
         </div>
         {% endblock %}
 
-        <!-- DEEP SEA LAYER: UNIFIED 4-COLUMN FOOTER (max-w-7xl) -->
+        <!-- DEEP SEA LAYER: 4-COLUMN FOOTER -->
         <footer class="pt-12 pb-24 md:pb-12 text-slate-300 relative z-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-                    
-                    <!-- Col 1 (lg:col-span-4): Brand Info, tagline, verified Jetty No. 5 badge -->
+
+                    <!-- Col 1 -->
                     <div class="lg:col-span-4 space-y-4">
                         <div class="flex items-center gap-3">
                             <div class="w-12 h-12 rounded-xl bg-white p-1 shadow-md border border-slate-700 flex items-center justify-center overflow-hidden flex-shrink-0">
@@ -390,31 +207,25 @@
                             High-speed marine transfers and private speedboat charters operated by <strong class="text-white">Captain's Choice Sea Ventures</strong> out of Jetty No. 5, Gateway of India.
                         </p>
                         <div class="flex items-center gap-2 pt-1 flex-wrap">
-                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-sky-300 text-[11px] font-medium border border-slate-700 flex items-center gap-1">
-                                <span>🏛️</span> Jetty No. 5 Verified
-                            </span>
-                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-emerald-400 text-[11px] font-medium border border-slate-700">
-                                Coast Guard Compliant
-                            </span>
-                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-sky-200 text-[11px] font-medium border border-slate-700">
-                                ISO Life Vests
-                            </span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-sky-300 text-[11px] font-medium border border-slate-700">Jetty No. 5 Verified</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-emerald-400 text-[11px] font-medium border border-slate-700">Coast Guard Compliant</span>
+                            <span class="px-2.5 py-0.5 rounded bg-slate-800/80 text-sky-200 text-[11px] font-medium border border-slate-700">ISO Life Vests</span>
                         </div>
                     </div>
 
-                    <!-- Col 2 (lg:col-span-3): Popular Routes & Fares links -->
+                    <!-- Col 2 -->
                     <div class="lg:col-span-3 space-y-3">
-                        <h3 class="text-white font-bold text-sm font-display tracking-tight">Popular Routes & Fares</h3>
+                        <h3 class="text-white font-bold text-sm font-display tracking-tight">Popular Routes &amp; Fares</h3>
                         <ul class="space-y-2 text-xs text-slate-300">
-                            <li><a href="/book?route=gateway-mandwa" class="hover:text-sky-300 transition-colors">Gateway to Mandwa (~18 Mins)</a></li>
+                            <li><a href="/book?route=gateway-mandwa" class="hover:text-sky-300 transition-colors">Gateway to Mandwa (18–20 Mins)</a></li>
                             <li><a href="/book?route=mandwa-gateway" class="hover:text-sky-300 transition-colors">Mandwa to Gateway of India</a></li>
                             <li><a href="/book?route=gateway-elephanta" class="hover:text-sky-300 transition-colors">Elephanta Caves Heritage Tour</a></li>
                             <li><a href="/book?route=mumbai-harbour-cruise" class="hover:text-sky-300 transition-colors">Mumbai Harbour Sunset Cruise</a></li>
-                            <li><a href="/fleet" class="hover:text-sky-300 transition-colors">Our Speedboat (Specs & Blueprint)</a></li>
+                            <li><a href="/fleet" class="hover:text-sky-300 transition-colors">Our Speedboat (Specs &amp; Blueprint)</a></li>
                         </ul>
                     </div>
 
-                    <!-- Col 3 (lg:col-span-2): Boarding Point details -->
+                    <!-- Col 3 -->
                     <div class="lg:col-span-2 space-y-3">
                         <h3 class="text-white font-bold text-sm font-display tracking-tight">Boarding Point</h3>
                         <p class="text-xs text-slate-300 leading-relaxed">
@@ -423,19 +234,19 @@
                             Apollo Bandar, Colaba,<br>
                             Mumbai 400001
                         </p>
-                        <a href="{{ google_maps_url }}" target="_blank" class="inline-flex items-center gap-1 text-xs text-[#38BDF8] font-semibold hover:underline">
+                        <a href="{{ google_maps_url }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs text-[#38BDF8] font-semibold hover:underline">
                             <span>Google Maps Directions</span>
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         </a>
                     </div>
 
-                    <!-- Col 4 (lg:col-span-3): Instant Bookings & WhatsApp Desk contact -->
+                    <!-- Col 4 -->
                     <div class="lg:col-span-3 space-y-3">
-                        <h3 class="text-white font-bold text-sm font-display tracking-tight">Instant Bookings & Desk</h3>
+                        <h3 class="text-white font-bold text-sm font-display tracking-tight">Instant Bookings &amp; Desk</h3>
                         <div class="space-y-1.5 text-xs text-slate-300">
                             <p>
                                 <span class="text-slate-400">WhatsApp Desk:</span>
-                                <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" class="text-emerald-300 font-semibold hover:text-emerald-200 ml-1">{{ whatsapp_display_phone }}</a>
+                                <a href="https://wa.me/{{ whatsapp_phone }}" target="_blank" rel="noopener noreferrer" class="text-emerald-300 font-semibold hover:text-emerald-200 ml-1">{{ whatsapp_display_phone }}</a>
                             </p>
                             <p>
                                 <span class="text-slate-400">Email:</span>
@@ -455,7 +266,7 @@
                     </div>
                 </div>
 
-                <!-- Bottom Copyright Line with Discreet Admin Login in bottom-right corner -->
+                <!-- Bottom Copyright Bar -->
                 <div class="mt-12 pt-6 border-t border-slate-800/80 text-xs text-slate-400 flex flex-col sm:flex-row justify-between items-center gap-4">
                     <p>&copy; 2026 {{ app_name }}. All rights reserved.</p>
                     <div class="flex items-center gap-4 text-slate-400">
@@ -471,16 +282,8 @@
 
     </div>
 
-    <!-- Mobile Menu Script -->
-    <script>
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        if (mobileMenuBtn && mobileMenu) {
-            mobileMenuBtn.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
-            });
-        }
-    </script>
+    <!-- Local Site Interaction Script (Zero external JS dependencies) -->
+    <script src="/static/js/site.js" defer></script>
 
     {% block extra_scripts %}{% endblock %}
 </body>

@@ -3,506 +3,245 @@
 {% block title %}Captain's Choice — Speedboat Booking from Gateway of India to Mandwa, Alibaug{% endblock %}
 
 {% block content %}
-<!-- ========================================== -->
-<!-- 1. HERO SECTION & INTERACTIVE FARE CHECKER -->
-<!-- ========================================== -->
-<section class="relative bg-white pt-12 pb-16 sm:pt-16 sm:pb-20 overflow-hidden border-b border-slate-900/5">
-    <!-- Ambient Coastal Radial Glows (Z-0) -->
-    <div class="absolute top-0 left-0 w-80 h-80 bg-[radial-gradient(circle_at_15%_15%,rgba(217,119,6,0.12)_0%,transparent_70%)] pointer-events-none z-0" aria-hidden="true"></div>
-    <div class="absolute bottom-0 right-0 w-80 h-80 bg-[radial-gradient(circle_at_85%_85%,rgba(13,148,136,0.14)_0%,transparent_70%)] pointer-events-none z-0" aria-hidden="true"></div>
+<!-- ============================================================ -->
+<!-- 1. SPLIT DAYLIGHT EDITORIAL HERO (GATEWAY OF INDIA • MANDWA) -->
+<!-- ============================================================ -->
+<section class="relative bg-[#F7F6F2] border-b border-slate-200/80 overflow-hidden" aria-label="Hero">
+    <div class="grid grid-cols-1 lg:grid-cols-[44%_56%] xl:grid-cols-[42%_58%] lg:min-h-[520px] xl:min-h-[590px] items-stretch">
 
-    <!-- 1. TOP-LEFT Skyline: Gateway of India Architectural SVG (Warm Sandstone Amber #D97706, Top-Left Framing Without Text Overlap) -->
-    <svg class="absolute top-2 left-0 w-48 opacity-15 pointer-events-none z-0 text-[#D97706]" viewBox="0 0 480 180" fill="currentColor" aria-hidden="true">
-        <!-- Taj Mahal Palace Historic Tower & Onion Dome Silhouette (Flanking Left) -->
-        <path d="M 0 180 L 0 95 L 35 95 L 35 75 L 48 75 L 48 45 C 48 30, 68 18, 68 18 C 68 18, 88 30, 88 45 L 88 75 L 102 75 L 102 95 L 125 95 L 125 180 Z" opacity="0.16" />
-        <line x1="68" y1="18" x2="68" y2="8" stroke="currentColor" stroke-width="2.5" opacity="0.25" />
-        <circle cx="68" cy="6" r="2.5" opacity="0.25" />
-        <path d="M 60 70 C 60 62, 76 62, 76 70 L 76 82 L 60 82 Z" fill="#FFFFFF" opacity="0.9" />
+        <!-- Left Panel: Clean Alabaster Editorial Copy & Instant Quote -->
+        <div class="order-2 lg:order-1 flex flex-col justify-center px-4 sm:px-6 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))] lg:pr-8 xl:pr-12 py-8 sm:py-10 lg:py-9">
+            <div class="w-full max-w-xl mx-auto lg:mx-0 space-y-4 sm:space-y-5">
 
-        <!-- Stepped Waterfront Plinth & Apollo Bunder Jetty Steps -->
-        <rect x="110" y="168" width="280" height="12" rx="1" opacity="0.24" />
-        <rect x="125" y="162" width="250" height="6" rx="1" opacity="0.22" />
-        <rect x="135" y="156" width="230" height="6" rx="1" opacity="0.20" />
-
-        <!-- Gateway of India Main Basalt Facade (Filled Silhouette) -->
-        <rect x="142" y="55" width="216" height="102" opacity="0.20" />
-
-        <!-- 4 Corner Minarets / Octagonal Turrets with Chhatri Domes -->
-        <path d="M 142 55 L 142 32 L 158 32 L 158 55 Z" opacity="0.25" />
-        <path d="M 140 32 C 140 22, 160 22, 160 32 Z" opacity="0.28" />
-        <line x1="150" y1="22" x2="150" y2="14" stroke="currentColor" stroke-width="2" opacity="0.30" />
-        <circle cx="150" cy="12" r="2" opacity="0.30" />
-
-        <path d="M 206 50 L 206 35 L 218 35 L 218 50 Z" opacity="0.25" />
-        <path d="M 204 35 C 204 27, 220 27, 220 35 Z" opacity="0.28" />
-        <line x1="212" y1="27" x2="212" y2="20" stroke="currentColor" stroke-width="1.8" opacity="0.30" />
-
-        <path d="M 282 50 L 282 35 L 294 35 L 294 50 Z" opacity="0.25" />
-        <path d="M 280 35 C 280 27, 296 27, 296 35 Z" opacity="0.28" />
-        <line x1="288" y1="27" x2="288" y2="20" stroke-width="1.8" opacity="0.30" />
-
-        <path d="M 342 55 L 342 32 L 358 32 L 358 55 Z" opacity="0.25" />
-        <path d="M 340 32 C 340 22, 360 22, 360 32 Z" opacity="0.28" />
-        <line x1="350" y1="22" x2="350" y2="14" stroke="currentColor" stroke-width="2" opacity="0.30" />
-        <circle cx="350" cy="12" r="2" opacity="0.30" />
-
-        <!-- Parapet Cornice Cresting -->
-        <rect x="142" y="48" width="216" height="7" opacity="0.26" />
-        <polygon points="218,48 226,38 274,38 282,48" opacity="0.26" />
-
-        <!-- Gateway Void Cutouts (Crisp negative space) -->
-        <path d="M 220 156 L 220 102 C 220 72, 240 56, 250 54 C 260 56, 280 72, 280 102 L 280 156 Z" fill="#FFFFFF" opacity="0.95" />
-        <path d="M 226 156 L 226 106 C 226 80, 242 66, 250 64 C 258 66, 274 80, 274 106 L 274 156 Z" fill="#D97706" opacity="0.08" />
-
-        <path d="M 164 156 L 164 116 C 164 98, 175 92, 182 92 C 189 92, 200 98, 200 116 L 200 156 Z" fill="#FFFFFF" opacity="0.95" />
-        <rect x="168" y="68" width="28" height="18" rx="2" fill="#FFFFFF" opacity="0.9" />
-
-        <path d="M 300 156 L 300 116 C 300 98, 311 92, 318 92 C 325 92, 336 98, 336 116 L 336 156 Z" fill="#FFFFFF" opacity="0.95" />
-        <rect x="304" y="68" width="28" height="18" rx="2" fill="#FFFFFF" opacity="0.9" />
-
-        <path d="M 120 178 Q 250 174 380 178" stroke="currentColor" stroke-width="2" opacity="0.25" />
-    </svg>
-
-    <!-- 2. BOTTOM-RIGHT Skyline: Mandwa Coconut Palms & Pier (Tropical Teal #0D9488, Z-0, Zero Mobile Collision) -->
-    <svg class="absolute bottom-0 right-0 pointer-events-none z-0 w-44 sm:w-64 lg:w-80 opacity-20 text-[#0D9488]" viewBox="0 0 480 180" fill="currentColor" aria-hidden="true">
-        <!-- Background Coastal Hills (Kankeshwar Ridge / Alibaug Headlands) -->
-        <path d="M 220 180 C 270 145, 340 120, 390 128 C 430 134, 460 110, 480 98 L 480 180 Z" opacity="0.12" />
-        <path d="M 320 180 C 370 150, 420 135, 480 145 L 480 180 Z" opacity="0.16" />
-
-        <!-- Mandwa Jetty Pier Timber Wharf Silhouette -->
-        <rect x="230" y="165" width="180" height="10" rx="1" opacity="0.22" />
-        <rect x="250" y="158" width="8" height="8" rx="1" opacity="0.26" />
-        <rect x="310" y="158" width="8" height="8" rx="1" opacity="0.26" />
-        <rect x="370" y="158" width="8" height="8" rx="1" opacity="0.26" />
-
-        <!-- Lush Swaying Alibaug Coconut Palm Trees (Solid Filled Trunks & Fronds) -->
-        <path d="M 390 170 C 388 125, 370 85, 340 45 C 344 45, 348 46, 348 47 C 376 86, 396 125, 398 170 Z" opacity="0.26" />
-        <path d="M 344 46 C 315 28, 280 26, 245 42 C 275 52, 310 56, 344 46 Z" opacity="0.25" />
-        <path d="M 344 46 C 330 18, 305 2, 275 0 C 295 18, 320 32, 344 46 Z" opacity="0.25" />
-        <path d="M 344 46 C 358 16, 385 4, 415 12 C 395 28, 370 40, 344 46 Z" opacity="0.25" />
-        <path d="M 344 46 C 380 28, 420 36, 450 65 C 418 68, 380 62, 344 46 Z" opacity="0.25" />
-        <path d="M 344 46 C 374 65, 390 92, 385 125 C 370 102, 355 82, 344 46 Z" opacity="0.25" />
-        <path d="M 344 46 C 320 68, 295 90, 280 120 C 300 96, 322 78, 344 46 Z" opacity="0.25" />
-
-        <path d="M 435 170 C 432 135, 422 100, 400 65 C 404 65, 407 66, 407 67 C 428 100, 439 135, 442 170 Z" opacity="0.23" />
-        <path d="M 403 66 C 380 48, 350 48, 325 62 C 350 70, 378 72, 403 66 Z" opacity="0.22" />
-        <path d="M 403 66 C 415 40, 438 28, 465 32 C 450 48, 430 58, 403 66 Z" opacity="0.22" />
-        <path d="M 403 66 C 435 55, 468 64, 485 92 C 460 92, 432 84, 403 66 Z" opacity="0.22" />
-        <path d="M 403 66 C 424 85, 435 110, 428 135 C 418 112, 410 94, 403 66 Z" opacity="0.22" />
-
-        <path d="M 200 176 Q 340 172 480 176" stroke="currentColor" stroke-width="2" opacity="0.25" />
-    </svg>
-
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            
-            <!-- Left 7 Columns: Value Proposition & Trust Metrics (Z-10) -->
-            <div class="lg:col-span-7 space-y-6 relative z-10">
-                <!-- Status Pill -->
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-slate-900/10 shadow-sm text-slate-800 text-xs font-semibold">
-                    <span class="w-2 h-2 rounded-full bg-[#0284C7]"></span>
-                    <span>Direct Jetty No. 5 Boarding • Gateway of India</span>
+                <!-- Eyebrow -->
+                <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-slate-600">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#0284C7] flex-shrink-0"></span>
+                    <span>Mumbai ⇄ Mandwa • Private Sea Transit</span>
                 </div>
 
-                <!-- Main Headline with Ocean Cyan Highlight -->
-                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight font-display text-[#0B192C] leading-[1.12]">
-                    Private Speedboats to Alibaug.<br>
-                    <span class="text-[#0284C7]">Transit in 18–20 Minutes.</span>
+                <!-- Headline -->
+                <h1 class="font-display font-extrabold text-[#0B192C] tracking-[-0.03em] leading-[1.06] text-[1.9rem] sm:text-[2.45rem] lg:text-[2.05rem] xl:text-[2.6rem]">
+                    Private Speedboats to Alibaug.
+                    <span class="block text-[#0284C7] mt-1">Transit in 18–20 Minutes.</span>
                 </h1>
 
-                <!-- Subtitle -->
-                <p class="text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed">
-                    Skip 3.5 hours of road traffic. Board your private twin-engine speedboat opposite The Taj Mahal Palace hotel and glide across Mumbai Harbour directly to Mandwa Jetty.
+                <!-- Supporting Copy -->
+                <p class="text-[13.5px] sm:text-[15px] lg:text-sm xl:text-[15px] text-slate-600 leading-relaxed max-w-md">
+                    Skip 3.5 hours of road traffic. Board your private twin-engine speedboat at Jetty No. 5, opposite The Taj Mahal Palace, and cross directly to Mandwa Jetty.
                 </p>
 
-                <!-- Actions: Navy Primary + Soft Mint WhatsApp -->
-                <div class="flex flex-wrap items-center gap-3.5 pt-1">
-                    <a href="/book" class="bg-[#0B192C] hover:bg-slate-800 text-white font-bold px-7 py-3.5 rounded-xl shadow-sm hover:shadow active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm flex items-center gap-2">
-                        <span>Reserve Speedboat</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                <!-- Clean Embedded Instant Charter Quote Box -->
+                <div class="bg-white rounded-2xl border border-slate-200/90 shadow-[0_8px_24px_rgba(15,23,42,0.04)] p-4 sm:p-5 space-y-3.5">
+                    <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-100">
+                        <div>
+                            <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-[#0284C7] block">Instant Fare Calculator</span>
+                            <h2 class="text-sm sm:text-base font-bold font-display text-[#0B192C] leading-snug">Quick Charter Quote</h2>
+                        </div>
+                        <span class="text-[10px] sm:text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-full whitespace-nowrap">
+                            Up to 8 Guests
+                        </span>
+                    </div>
+
+                    <!-- Route Selector Pills (Active state locked to #0B192C in CSS) -->
+                    <div class="grid grid-cols-3 gap-1.5" id="heroRoutePills" role="group" aria-label="Select charter route">
+                        <button type="button" data-route="gateway-mandwa" aria-pressed="true" class="route-pill active px-1.5 sm:px-2 py-2 rounded-xl flex items-center justify-center text-center text-[11px] font-semibold border leading-tight">
+                            Gateway ⇄ Mandwa
+                        </button>
+                        <button type="button" data-route="gateway-elephanta" aria-pressed="false" class="route-pill px-1.5 sm:px-2 py-2 rounded-xl flex items-center justify-center text-center text-[11px] font-semibold border leading-tight">
+                            Elephanta Tour
+                        </button>
+                        <button type="button" data-route="mumbai-harbour-cruise" aria-pressed="false" class="route-pill px-1.5 sm:px-2 py-2 rounded-xl flex items-center justify-center text-center text-[11px] font-semibold border leading-tight">
+                            Harbour Cruise
+                        </button>
+                    </div>
+
+                    <!-- Live Rate Summary -->
+                    <div class="bg-[#F8FAFC] rounded-xl px-3.5 py-2.5 border border-slate-200/80">
+                        <div class="flex items-center justify-between gap-2 flex-wrap">
+                            <div class="flex items-baseline gap-1.5">
+                                <span id="heroEstimatedPrice" class="text-xl sm:text-2xl font-extrabold text-[#0B192C] font-display tracking-tight">₹6,500</span>
+                                <span class="text-xs text-slate-500 font-medium">/ whole boat</span>
+                            </div>
+                            <span class="text-[10px] sm:text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200 whitespace-nowrap">
+                                Skipper &amp; Fuel Incl.
+                            </span>
+                        </div>
+                        <p id="heroPerGuestHelper" class="text-[11px] text-slate-500 mt-1 font-medium">
+                            Approx. ₹1,080 per guest for 6 guests (up to 8 allowed).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Primary & Secondary Actions -->
+                <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3 pt-0.5">
+                    <a id="heroCheckSlotsBtn" href="/book?route=gateway-mandwa&amp;boat=speedboat-yamaha-8" class="bg-[#0B192C] hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl shadow-sm transition-colors text-xs sm:text-sm flex items-center justify-center gap-2 whitespace-nowrap">
+                        <span>Check Available Slots</span>
+                        <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
-                    
-                    <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20would%20like%20to%20inquire%20about%20a%20private%20speedboat%20from%20Gateway%20of%20India." target="_blank" class="bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 font-bold px-6 py-3.5 rounded-xl shadow-sm active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm flex items-center gap-2">
-                        <svg class="w-4 h-4 fill-[#047857]" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
+                    <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20would%20like%20to%20inquire%20about%20a%20private%20speedboat%20from%20Gateway%20of%20India." target="_blank" rel="noopener noreferrer" class="bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 font-bold px-5 py-3 rounded-xl transition-colors text-xs sm:text-sm flex items-center justify-center gap-2 whitespace-nowrap">
+                        <svg class="w-4 h-4 fill-[#047857] flex-shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.761.784 2.791.784 3.182 0 5.768-2.587 5.768-5.768.001-3.182-2.585-5.768-5.768-5.768zm0 10.334c-.878 0-1.637-.253-2.348-.682l-.168-.102-1.742.457.465-1.698-.112-.178c-.469-.748-.718-1.464-.718-2.531 0-2.518 2.049-4.567 4.569-4.567 2.52 0 4.569 2.049 4.569 4.568 0 2.52-2.049 4.533-4.465 4.533z"/></svg>
                         <span>WhatsApp Desk</span>
                     </a>
                 </div>
 
-                <!-- Trust Metrics Bar (Divided by Subtle Hairlines) -->
-                <div class="grid grid-cols-3 max-w-lg pt-6 mt-6 border-t border-slate-200/80 divide-x divide-slate-200">
-                    <div class="pr-4">
-                        <div class="text-xl sm:text-2xl font-extrabold text-[#0B192C] font-display tracking-tight">18 Mins</div>
-                        <div class="text-xs text-slate-500 font-medium mt-0.5">Transit Time</div>
-                    </div>
-                    <div class="px-4">
-                        <div class="text-xl sm:text-2xl font-extrabold text-[#0284C7] font-display tracking-tight">Jetty No. 5</div>
-                        <div class="text-xs text-slate-500 font-medium mt-0.5">Opp. Taj Hotel</div>
-                    </div>
-                    <div class="pl-4">
-                        <div class="text-xl sm:text-2xl font-extrabold text-[#D97706] font-display tracking-tight flex items-center gap-1">
-                            <span>4.9</span>
-                            <span class="text-sm">★</span>
-                        </div>
-                        <div class="text-xs text-slate-500 font-medium mt-0.5">Verified Rating</div>
-                    </div>
+                <!-- Minimalist Editorial Fact Line -->
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 pt-2 border-t border-slate-300/60 text-[10.5px] sm:text-[11px] font-semibold uppercase tracking-[0.09em] text-slate-600">
+                    <span>18–20 Min</span>
+                    <span class="text-slate-300" aria-hidden="true">•</span>
+                    <span>38 Knots</span>
+                    <span class="text-slate-300" aria-hidden="true">•</span>
+                    <span>Jetty No. 5, Colaba</span>
+                    <span class="text-slate-300" aria-hidden="true">•</span>
+                    <span class="text-[#B45309]">4.9★ Rated</span>
                 </div>
             </div>
-
-            <!-- Right 5 Columns: Floating Interactive Quick-Quote Card (Z-10) -->
-            <div class="lg:col-span-5 relative z-10">
-                <div class="bg-white rounded-2xl p-6 sm:p-7 shadow-[0_8px_30px_rgb(0,0,0,0.06)] ring-1 ring-slate-900/5 transition-all">
-                    
-                    <div class="flex items-center justify-between pb-4 border-b border-slate-100">
-                        <div>
-                            <span class="text-[11px] uppercase font-bold tracking-wider text-[#0284C7] block">Instant Fare Calculator</span>
-                            <h2 class="text-lg font-bold font-display text-[#0B192C]">Quick Charter Quote</h2>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-sky-50 text-[#0284C7] border border-sky-100">
-                            Fixed Charter Rates
-                        </span>
-                    </div>
-
-                    <!-- Interactive Controls -->
-                    <div class="mt-5 space-y-4">
-                        
-                        <!-- Route Selection Pills -->
-                        <div>
-                            <label class="block text-xs font-semibold text-slate-700 mb-2">Select Route</label>
-                            <div class="grid grid-cols-3 gap-1.5" id="heroRoutePills">
-                                <button type="button" data-route="gateway-mandwa" class="route-pill active px-2.5 py-2 rounded-xl text-center text-xs font-semibold border">
-                                    Gateway ⇄ Mandwa
-                                </button>
-                                <button type="button" data-route="gateway-elephanta" class="route-pill px-2.5 py-2 rounded-xl text-center text-xs font-semibold border">
-                                    Elephanta Tour
-                                </button>
-                                <button type="button" data-route="mumbai-harbour-cruise" class="route-pill px-2.5 py-2 rounded-xl text-center text-xs font-semibold border">
-                                    Harbour Cruise
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- Flagship Vessel Static Specification Badge -->
-                        <div>
-                            <label class="block text-xs font-semibold text-slate-700 mb-2">Private Charter Vessel</label>
-                            <div class="bg-slate-50 border border-slate-200/90 rounded-xl p-3 flex items-center gap-3">
-                                <div class="w-9 h-9 rounded-lg bg-sky-100 text-[#0284C7] flex items-center justify-center font-bold text-base flex-shrink-0">
-                                    🚤
-                                </div>
-                                <div class="min-w-0 flex-1">
-                                    <div class="flex items-center gap-1.5 flex-wrap">
-                                        <span class="text-xs font-extrabold text-[#0B192C] font-display">Speedster 24 Twin-Yamaha</span>
-                                        <span class="text-[9px] uppercase font-bold px-1.5 py-0.5 rounded bg-sky-100 text-[#0284C7]">Flagship</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-500 font-medium truncate">Up to 8 Guests • Private Express Charter • 18 Mins</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Dynamic Fare Display Box -->
-                        <div class="bg-slate-50/80 rounded-xl p-4 border border-slate-200/80 transition-all">
-                            <div class="flex items-baseline justify-between">
-                                <div>
-                                    <span class="text-[11px] text-slate-500 block uppercase font-medium">Estimated Private Charter</span>
-                                    <div class="flex items-baseline gap-1.5 mt-0.5">
-                                        <span id="heroEstimatedPrice" class="text-2xl font-extrabold text-[#0B192C] font-display tracking-tight">₹6,500</span>
-                                        <span class="text-xs text-slate-500 font-medium">/ whole boat</span>
-                                    </div>
-                                </div>
-                                <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
-                                    Skipper & Fuel Incl.
-                                </span>
-                            </div>
-                            <p id="heroPerGuestHelper" class="text-xs text-slate-500 mt-2 font-medium">
-                                Approx. ₹1,080 per guest for 6 guests.
-                            </p>
-                        </div>
-
-                        <!-- High-Contrast CTA Button -->
-                        <a id="heroCheckSlotsBtn" href="/book?route=gateway-mandwa&boat=speedboat-yamaha-8" class="w-full bg-[#0B192C] hover:bg-slate-800 text-white font-bold py-3.5 rounded-xl shadow-sm hover:shadow active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm flex items-center justify-center gap-2">
-                            <span>Check Available Slots</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                        </a>
-
-                        <!-- WhatsApp In-Card Link -->
-                        <div class="text-center pt-1">
-                            <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20am%20looking%20for%20a%20speedboat%20quote%20for%20Gateway%20to%20Mandwa." target="_blank" class="text-xs text-slate-500 hover:text-emerald-700 font-medium inline-flex items-center gap-1.5 transition-colors">
-                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                                Need custom timings or group booking? <strong class="text-slate-800 underline">Chat on WhatsApp</strong>
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
         </div>
+
+        <!-- Right Panel: Clean Full-Bleed Mumbai Harbour Speedboat Photography -->
+        <div class="order-1 lg:order-2 hero-photo-frame relative w-full aspect-[16/10] sm:aspect-[16/9] lg:aspect-auto lg:min-h-full overflow-hidden bg-slate-200">
+            <img
+                src="/static/images/hero-gateway-speedboat.jpg"
+                alt="Captain's Choice private speedboat cruising across Mumbai Harbour in front of the Gateway of India and The Taj Mahal Palace Hotel"
+                class="w-full h-full object-cover object-[50%_58%]"
+                fetchpriority="high"
+            >
+            <!-- Soft architectural seam blend on desktop left edge -->
+            <div class="hidden lg:block absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#F7F6F2]/40 to-transparent pointer-events-none" aria-hidden="true"></div>
+
+            <!-- Subtle bottom-right location tag -->
+            <div class="hidden sm:inline-flex items-center gap-2 absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full bg-[#0B192C]/70 backdrop-blur-md border border-white/15 text-white/95 text-[10px] font-mono tracking-[0.12em] uppercase">
+                <span>Apollo Bandar, Colaba</span>
+                <span class="text-sky-300/60">•</span>
+                <span>18.9220° N, 72.8347° E</span>
+            </div>
+        </div>
+
     </div>
 </section>
 
-<!-- ======================================================== -->
-<!-- 2. INTERACTIVE SPEEDBOAT TRANSIT ANIMATION & WAVE DIVIDER -->
-<!-- ======================================================== -->
-<section class="relative bg-white pt-6 pb-12 overflow-hidden" aria-label="Harbour Transit Track">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        
-        <!-- Transit Track Card (Full Width Matching Hero) -->
-        <div class="w-full bg-gradient-to-r from-sky-50/70 via-white to-sky-50/70 rounded-2xl p-4 sm:p-6 border border-slate-200/80 shadow-sm">
-            <div class="flex items-center justify-between mb-3 sm:mb-6">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-[#0284C7] flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-[#0284C7] animate-pulse"></span>
-                    Express Nautical Transfer Corridor
+<!-- ============================================================ -->
+<!-- 2. CLEAN STATIC ROUTE BAR & KEY PASSAGE METRICS              -->
+<!-- ============================================================ -->
+<section class="bg-white border-b border-slate-200/80 py-8 sm:py-10" aria-label="Gateway to Mandwa Passage Details">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Architectural Static Route Line (Replaces Animated Boat Track) -->
+        <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-5 md:gap-4">
+
+            <!-- Departure Pier -->
+            <div class="md:col-span-4 flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-[#F8FAFC] border border-slate-200 text-[#0B192C] flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-4 7 4v12M9 21v-5a3 3 0 016 0v5"/>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#0284C7] block">Departure</span>
+                    <div class="text-sm sm:text-base font-extrabold text-[#0B192C] font-display truncate">Mumbai — Jetty No. 5</div>
+                    <div class="text-xs text-slate-500 truncate">Apollo Bandar, Opp. The Taj Mahal Palace</div>
+                </div>
+            </div>
+
+            <!-- Static Route Connector -->
+            <div class="md:col-span-4 flex flex-col items-center justify-center px-1 md:px-4">
+                <div class="w-full flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#0B192C] flex-shrink-0"></span>
+                    <div class="flex-1 h-[1.5px] bg-gradient-to-r from-[#0B192C] via-[#0284C7] to-teal-600"></div>
+                    <svg class="w-4 h-4 text-teal-600 flex-shrink-0 -ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <span class="mt-2 text-[11px] font-mono font-semibold uppercase tracking-[0.12em] text-slate-600 text-center">
+                    14 km • 18–20 mins • Direct
                 </span>
-                <span class="text-xs text-slate-500 font-medium">14 km High-Speed Passage • 18 Mins</span>
             </div>
 
-            <!-- MOBILE VIEW (< 768px): Clean Vertical Stack [Mumbai Card] -> [Animated Track] -> [Alibaug Card] -->
-            <div class="md:hidden space-y-3">
-                <!-- 1. Top: Mumbai Jetty No. 5 Card -->
-                <div class="flex items-center gap-3 bg-white p-3.5 rounded-xl border border-amber-200/90 shadow-sm">
-                    <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 flex items-center justify-center flex-shrink-0">
-                        <svg class="w-5 h-5 text-amber-600" viewBox="0 0 32 32" fill="none">
-                            <path d="M 3 28 L 29 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 5 26 L 27 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M 5 26 L 5 11 L 27 11 L 27 26" stroke="currentColor" stroke-width="1.8"/>
-                            <path d="M 13 26 L 13 18 C 13 14, 16 12, 16 12 C 16 12, 19 14, 19 18 L 19 26 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.8"/>
-                        </svg>
-                    </div>
-                    <div class="min-w-0 flex-1">
-                        <div class="flex items-center justify-between">
-                            <span class="block text-[#0B192C] font-extrabold text-sm font-display truncate">Mumbai (Jetty No. 5)</span>
-                            <span class="text-[10px] font-bold text-amber-800 bg-amber-100/90 px-2 py-0.5 rounded border border-amber-200/60">Departure</span>
-                        </div>
-                        <span class="text-[11px] text-slate-500 font-medium block truncate mt-0.5">Opposite The Taj Mahal Palace, Colaba</span>
-                    </div>
+            <!-- Arrival Pier -->
+            <div class="md:col-span-4 flex items-center md:justify-end gap-3.5 md:text-right">
+                <div class="md:order-2 w-11 h-11 rounded-xl bg-[#F8FAFC] border border-slate-200 text-teal-700 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.33-6-10a6 6 0 1112 0c0 4.67-6 10-6 10z"/>
+                        <circle cx="12" cy="11" r="2.2"/>
+                    </svg>
                 </div>
-
-                <!-- 2. Middle: Full-Width Horizontal Animated Speedboat Water Track -->
-                <div class="w-full h-16 relative overflow-hidden py-2 flex items-center justify-center">
-                    <div class="w-full relative flex items-center">
-                        <div class="w-full h-[2.5px] bg-gradient-to-r from-amber-400 via-[#0284C7] to-teal-400 rounded-full opacity-70"></div>
-                        <div class="absolute inset-0 border-b-2 border-dashed border-slate-400/50 top-1/2 -translate-y-1/2"></div>
-                        <div class="absolute inset-0 h-[2.5px] bg-gradient-to-r from-amber-400/50 via-[#38BDF8] to-teal-400/50 blur-[2px] opacity-70 animate-pulse top-1/2 -translate-y-1/2"></div>
-                        
-                        <!-- Corridor Waypoint Dots -->
-                        <div class="absolute left-1/4 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-amber-500 ring-2 ring-amber-100"></div>
-                        <div class="absolute left-2/4 top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-[#0284C7] ring-2 ring-sky-100"></div>
-                        <div class="absolute left-3/4 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-teal-500 ring-2 ring-teal-100"></div>
-                    </div>
-
-                    <!-- Gliding Speedboat Component for Mobile -->
-                    <div class="absolute top-1/2 -translate-y-1/2 animate-boat-glide pointer-events-none z-10 flex flex-col items-center">
-                        <div class="-mt-8 mb-1">
-                            <span class="px-2.5 py-0.5 text-[9px] font-bold tracking-tight bg-[#0B192C] text-[#38BDF8] rounded-full shadow-md whitespace-nowrap border border-cyan-400/40 flex items-center gap-1">
-                                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
-                                <span>⚡ ~18 Mins Express</span>
-                            </span>
-                        </div>
-                        <div class="relative flex items-center animate-boat-flip">
-                            <svg class="w-9 h-6 text-[#0B192C] drop-shadow-md" viewBox="0 0 64 36" fill="currentColor">
-                                <path d="M 4 24 L 14 26 L 52 26 L 62 18 L 48 18 L 36 12 L 20 12 L 14 18 L 4 20 Z" fill="#0B192C" />
-                                <polygon points="22,13 35,13 32,18 19,18" fill="#38BDF8" opacity="0.95" />
-                                <rect x="2" y="19" width="4" height="9" rx="1" fill="#475569" />
-                                <rect x="6" y="21" width="3" height="7" rx="1" fill="#64748B" />
-                                <path d="M 8 27 Q 24 28 44 27 L 60 21" stroke="#38BDF8" stroke-width="2" fill="none" />
-                            </svg>
-                            <div class="absolute -left-6 top-1/2 -translate-y-1/2 w-8 h-2 bg-gradient-to-r from-transparent via-cyan-400 to-white rounded-full blur-[1px] opacity-85 animate-wake"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 3. Bottom: Alibaug Mandwa Jetty Card -->
-                <div class="flex items-center gap-3 bg-white p-3.5 rounded-xl border border-teal-200/90 shadow-sm">
-                    <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center flex-shrink-0">
-                        <svg class="w-5 h-5 text-teal-600" viewBox="0 0 32 32" fill="none">
-                            <circle cx="21" cy="9" r="4.5" fill="#FBBF24" fill-opacity="0.8" stroke="#F59E0B" stroke-width="1.2"/>
-                            <path d="M 3 28 C 8 26.5, 12 28.5, 17 27 C 22 25.5, 26 27.5, 30 26.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 13 27 C 13 20, 11 14, 8 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <div class="min-w-0 flex-1">
-                        <div class="flex items-center justify-between">
-                            <span class="block text-[#0B192C] font-extrabold text-sm font-display truncate">Alibaug (Mandwa Jetty)</span>
-                            <span class="text-[10px] font-bold text-teal-800 bg-teal-100/90 px-2 py-0.5 rounded border border-teal-200/60">Arrival</span>
-                        </div>
-                        <span class="text-[11px] text-slate-500 font-medium block truncate mt-0.5">Speedboat Pontoon • Direct Raigad Access</span>
-                    </div>
+                <div class="md:order-1 min-w-0">
+                    <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-teal-700 block">Arrival</span>
+                    <div class="text-sm sm:text-base font-extrabold text-[#0B192C] font-display truncate">Alibaug — Mandwa Jetty</div>
+                    <div class="text-xs text-slate-500 truncate">Private Speedboat Pontoon • Raigad</div>
                 </div>
             </div>
 
-            <!-- DESKTOP / TABLET VIEW (md:flex): Single Horizontal Row [Mumbai Node] ➔ [Track (flex-1)] ➔ [Alibaug Node] -->
-            <div class="hidden md:flex items-center justify-between gap-4 lg:gap-8">
-                
-                <!-- Left Node: Mumbai (Jetty No. 5) -->
-                <div class="flex items-center gap-3.5 bg-white px-4 py-3.5 rounded-2xl border border-amber-200/90 shadow-sm z-20 flex-shrink-0">
-                    <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 flex items-center justify-center shadow-xs flex-shrink-0">
-                        <svg class="w-7 h-7 text-amber-600 drop-shadow-xs" viewBox="0 0 32 32" fill="none">
-                            <path d="M 3 28 L 29 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 5 26 L 27 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M 5 26 L 5 11 L 27 11 L 27 26" stroke="currentColor" stroke-width="1.8"/>
-                            <path d="M 4 11 L 4 7 C 4 5.5, 7 5.5, 7 7 L 7 11" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M 12 11 L 12 8 C 12 7, 14 7, 14 8 L 14 11" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M 18 11 L 18 8 C 18 7, 20 7, 20 8 L 20 11" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M 25 11 L 25 7 C 25 5.5, 28 5.5, 28 7 L 28 11" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M 14 10 L 14 7 L 18 7 L 18 10" stroke="currentColor" stroke-width="1.5"/>
-                            <path d="M 13 26 L 13 18 C 13 14, 16 12, 16 12 C 16 12, 19 14, 19 18 L 19 26 Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.8"/>
-                            <path d="M 7 26 L 7 20 C 7 18, 9 17, 10 17 C 11 17, 11 18, 11 20 L 11 26" stroke="currentColor" stroke-width="1.2"/>
-                            <path d="M 21 26 L 21 20 C 21 18, 21 17, 22 17 C 23 17, 25 18, 25 20 L 25 26" stroke="currentColor" stroke-width="1.2"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <div class="flex items-center gap-1.5">
-                            <span class="block text-[#0B192C] font-extrabold text-sm sm:text-base leading-tight font-display">Mumbai (Jetty No. 5)</span>
-                        </div>
-                        <div class="mt-1 flex items-center gap-2">
-                            <span class="text-[10px] font-bold text-amber-800 bg-amber-100/90 px-2 py-0.5 rounded-md inline-flex items-center gap-1 border border-amber-200/60">
-                                🏛️ Heritage Pier • Colaba
-                            </span>
-                            <span class="hidden sm:inline text-[11px] text-slate-500 font-medium">Opp. Taj Hotel</span>
-                        </div>
-                    </div>
-                </div>
+        </div>
 
-                <!-- Center Connecting Route Line -->
-                <div class="relative flex-1 mx-4 lg:mx-8 h-28 flex items-center justify-center overflow-hidden">
-                    <div class="w-full relative flex items-center">
-                        <div class="w-full h-[2.5px] bg-gradient-to-r from-amber-400 via-[#0284C7] to-teal-400 rounded-full opacity-65"></div>
-                        <div class="absolute inset-0 border-b-2 border-dashed border-slate-400/50 top-1/2 -translate-y-1/2"></div>
-                        <div class="absolute inset-0 h-[2.5px] bg-gradient-to-r from-amber-400/50 via-[#38BDF8] to-teal-400/50 blur-[2px] opacity-70 animate-pulse top-1/2 -translate-y-1/2"></div>
-
-                        <!-- Storytelling waypoints across the harbor corridor -->
-                        <div class="absolute left-1/4 top-1/2 -translate-y-1/2 flex flex-col items-center">
-                            <div class="w-2.5 h-2.5 rounded-full bg-amber-500 ring-4 ring-amber-100 shadow-xs"></div>
-                            <span class="text-[9px] font-mono font-semibold text-amber-700/80 mt-1 hidden sm:block">Jetty 5</span>
-                        </div>
-                        <div class="absolute left-2/4 top-1/2 -translate-y-1/2 flex flex-col items-center">
-                            <div class="w-3 h-3 rounded-full bg-[#0284C7] ring-4 ring-sky-100 shadow-xs"></div>
-                            <span class="text-[9px] font-mono font-semibold text-sky-700/80 mt-1 hidden sm:block">Channel</span>
-                        </div>
-                        <div class="absolute left-3/4 top-1/2 -translate-y-1/2 flex flex-col items-center">
-                            <div class="w-2.5 h-2.5 rounded-full bg-teal-500 ring-4 ring-teal-100 shadow-xs"></div>
-                            <span class="text-[9px] font-mono font-semibold text-teal-700/80 mt-1 hidden sm:block">Mandwa</span>
-                        </div>
-                    </div>
-
-                    <!-- Gliding Speedboat Component for Desktop -->
-                    <div class="absolute top-1/2 -translate-y-1/2 animate-boat-glide pointer-events-none z-10 flex flex-col items-center">
-                        <div class="-mt-9 mb-1">
-                            <span class="px-2.5 py-0.5 text-[9px] sm:text-[10px] font-bold tracking-tight bg-[#0B192C] text-[#38BDF8] rounded-full shadow-md whitespace-nowrap border border-cyan-400/40 flex items-center gap-1.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
-                                <span>⚡ ~18 Mins Express</span>
-                            </span>
-                        </div>
-                        <div class="relative flex items-center animate-boat-flip">
-                            <svg class="w-11 sm:w-12 h-7 text-[#0B192C] drop-shadow-md" viewBox="0 0 64 36" fill="currentColor">
-                                <path d="M 4 24 L 14 26 L 52 26 L 62 18 L 48 18 L 36 12 L 20 12 L 14 18 L 4 20 Z" fill="#0B192C" />
-                                <polygon points="22,13 35,13 32,18 19,18" fill="#38BDF8" opacity="0.95" />
-                                <rect x="2" y="19" width="4" height="9" rx="1" fill="#475569" />
-                                <rect x="6" y="21" width="3" height="7" rx="1" fill="#64748B" />
-                                <path d="M 8 27 Q 24 28 44 27 L 60 21" stroke="#38BDF8" stroke-width="2" fill="none" />
-                            </svg>
-                            <div class="absolute -left-8 top-1/2 -translate-y-1/2 w-10 h-2.5 bg-gradient-to-r from-transparent via-cyan-400 to-white rounded-full blur-[1px] opacity-85 animate-wake"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Node: Alibaug (Mandwa Jetty) -->
-                <div class="flex items-center gap-3.5 bg-white px-4 py-3.5 rounded-2xl border border-teal-200/90 shadow-sm z-20 flex-shrink-0 text-right justify-end">
-                    <div>
-                        <div class="flex items-center justify-end gap-1.5">
-                            <span class="block text-[#0B192C] font-extrabold text-sm sm:text-base leading-tight font-display">Alibaug (Mandwa Jetty)</span>
-                        </div>
-                        <div class="mt-1 flex items-center justify-end gap-2">
-                            <span class="hidden sm:inline text-[11px] text-slate-500 font-medium">~18 Mins Transit</span>
-                            <span class="text-[10px] font-bold text-teal-800 bg-teal-100/90 px-2 py-0.5 rounded-md inline-flex items-center gap-1 border border-teal-200/60">
-                                🌴 Coastal Pier • Raigad
-                            </span>
-                        </div>
-                    </div>
-                    <div class="w-12 h-12 rounded-xl bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center shadow-xs flex-shrink-0">
-                        <svg class="w-7 h-7 text-teal-600 drop-shadow-xs" viewBox="0 0 32 32" fill="none">
-                            <circle cx="21" cy="9" r="4.5" fill="#FBBF24" fill-opacity="0.8" stroke="#F59E0B" stroke-width="1.2"/>
-                            <path d="M 3 28 C 8 26.5, 12 28.5, 17 27 C 22 25.5, 26 27.5, 30 26.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 5 30 C 10 29, 14 30.5, 19 29.5 C 24 28.5, 27 29.8, 30 29" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
-                            <path d="M 13 27 C 13 20, 11 14, 8 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                            <path d="M 8 9 C 5 7, 2 8, 1 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                            <path d="M 8 9 C 7 5, 4 3, 2 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                            <path d="M 8 9 C 10 5, 13 4, 15 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                            <path d="M 8 9 C 11 8, 14 10, 15 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                            <path d="M 8 9 C 9 12, 9 15, 7 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M 18 27 C 18 21, 20 17, 23 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                            <path d="M 23 13 C 21 11, 18 11, 17 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M 23 13 C 23 10, 25 8, 27 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M 23 13 C 25 12, 28 13, 29 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                </div>
-
+        <!-- Crisp Operational Strip -->
+        <div class="mt-7 pt-6 border-t border-slate-100 grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+            <div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 block">Daily Schedule</span>
+                <span class="text-sm sm:text-base font-extrabold font-display text-[#0B192C] mt-0.5 block">6:00 AM – 8:00 PM</span>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 block">Charter Type</span>
+                <span class="text-sm sm:text-base font-extrabold font-display text-[#0B192C] mt-0.5 block">100% Private Boat</span>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 block">Vessel Capacity</span>
+                <span class="text-sm sm:text-base font-extrabold font-display text-[#0B192C] mt-0.5 block">Up to 8 Guests + Crew</span>
+            </div>
+            <div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-500 block">Safety Standard</span>
+                <span class="text-sm sm:text-base font-extrabold font-display text-emerald-700 mt-0.5 block">Coast Guard Certified</span>
             </div>
         </div>
 
     </div>
-
-    <!-- Subtle Slow-Moving SVG Wave Divider (6s Loop) -->
-    <div class="w-full overflow-hidden leading-none mt-8 -mb-1 text-[#F8FAFC]">
-        <svg class="w-full h-8 sm:h-12 animate-wave-drift text-[#F8FAFC]" viewBox="0 0 1200 120" preserveAspectRatio="none" fill="currentColor">
-            <path d="M0,0 C150,55 350,-40 500,30 C650,90 900,10 1200,40 L1200,120 L0,120 Z"></path>
-        </svg>
-    </div>
 </section>
 
 <!-- ======================================================== -->
-<!-- 3. "LUXURY BOARDING PASS" ROUTE CARDS & RELEVANT IMAGERY -->
+<!-- 3. "LUXURY BOARDING PASS" ROUTE CARDS & LOCAL IMAGERY    -->
 <!-- ======================================================== -->
 <section id="routes" class="py-16 sm:py-20 bg-[#F8FAFC]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <!-- Header -->
-        <div class="max-w-2xl mb-12">
+        <div class="max-w-2xl mb-10 sm:mb-12">
             <span class="text-xs uppercase font-extrabold tracking-wider text-[#0284C7] block mb-1">
-                Luxury Boarding Passes
+                Private Charter Routes
             </span>
             <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-[#0B192C] tracking-tight">
-                Curated Marine Transfers & Charters
+                Curated Marine Transfers &amp; Charters
             </h2>
             <p class="text-slate-500 text-xs sm:text-sm mt-1 leading-relaxed">
                 Private twin-engine speedboat charters departing on your schedule from Jetty No. 5, Gateway of India.
             </p>
         </div>
 
-        <!-- 4-Column Luxury Boarding Pass Grid (Symmetrical 4-Card Layout) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- 4-Column Responsive Boarding Pass Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {% for r in routes %}
-            <div class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.06)] ring-1 ring-slate-900/5 hover:shadow-[0_14px_35px_rgb(0,0,0,0.08)] transition-all duration-300 flex flex-col group">
-                
-                <!-- Relevant Maritime Imagery with Floating Glass Badges -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.05)] ring-1 ring-slate-900/5 hover:shadow-[0_14px_35px_rgb(0,0,0,0.08)] transition-shadow duration-300 flex flex-col group">
+
+                <!-- Localized Route Imagery -->
                 <div class="relative h-52 overflow-hidden bg-slate-900">
-                    <img src="{{ r.image }}" alt="{{ r.name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <img src="{{ r.image }}" alt="{{ r.name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
-                    
-                    <!-- Floating Top-Left Duration Badge -->
-                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full backdrop-blur-md bg-white/90 text-[#0B192C] text-xs font-bold shadow-sm flex items-center gap-1.5">
-                        <span>⏱️ {{ r.duration }}</span>
+
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full backdrop-blur-md bg-white/90 text-[#0B192C] text-[11px] font-bold shadow-sm">
+                        {{ r.duration }}
                     </span>
 
-                    <!-- Floating Top-Right Vessel Type Badge -->
-                    <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full backdrop-blur-md bg-white/90 text-slate-800 text-xs font-semibold shadow-sm">
-                        {{ r.vessel_type|default('Private Boat • Up to 8 Pax') }}
+                    <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full backdrop-blur-md bg-[#0B192C]/75 text-white text-[10px] font-semibold border border-white/15">
+                        {{ r.vessel_type|default('Private Boat • Up to 8 Guests') }}
                     </span>
                 </div>
 
-                <!-- Card Body (Boarding Pass Aesthetic) -->
-                <div class="p-6 flex-1 flex flex-col justify-between">
+                <!-- Card Body -->
+                <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
                     <div>
-                        <!-- Route Title with Heritage Arch / Palm Icons -->
-                        <div class="flex items-start gap-2.5">
-                            <span class="text-lg">🏛️</span>
-                            <h3 class="font-bold text-base text-[#0B192C] font-display leading-snug">{{ r.name }}</h3>
-                        </div>
+                        <h3 class="font-bold text-base text-[#0B192C] font-display leading-snug">{{ r.name }}</h3>
                         <p class="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">{{ r.description }}</p>
 
-                        <!-- 3 Scannable Spec Pills -->
                         <div class="mt-4 flex flex-wrap items-center gap-1.5">
-                            {% for spec in r.specs|default(['⚡ Twin-Engine', '👥 Max 6–8 Pax', '🧳 Luggage Included']) %}
+                            {% for spec in r.specs|default(['Twin-Engine', 'Max 6–8 Pax', 'Luggage Included']) %}
                             <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
                                 {{ spec }}
                             </span>
@@ -510,25 +249,22 @@
                         </div>
                     </div>
 
-                    <!-- Boarding-Pass Dashed Divider -->
                     <div class="my-4 border-t border-dashed border-slate-200"></div>
 
-                    <!-- Clear Pricing & CTA Pill -->
-                    <div class="flex items-center justify-between">
+                    <div class="flex items-center justify-between gap-2">
                         <div>
                             <div class="flex items-baseline gap-1">
                                 <span class="text-xl font-extrabold text-[#0B192C] font-display tracking-tight">₹{{ "{:,}".format(r.base_fare) }}</span>
-                                <span class="text-xs text-slate-500 font-medium">/ whole boat</span>
+                                <span class="text-[11px] text-slate-500 font-medium">/ boat</span>
                             </div>
-                            <span class="text-[10px] text-slate-400 block font-normal">(Up to 6–8 guests)</span>
+                            <span class="text-[10px] text-slate-400 block font-normal">Up to 6–8 guests</span>
                         </div>
-                        
-                        <a href="/book?route={{ r.id }}" class="px-5 py-2.5 rounded-xl bg-[#0B192C] hover:bg-slate-800 text-white text-xs font-bold shadow-sm active:scale-[0.98] transition-all duration-200 flex items-center gap-1.5">
+
+                        <a href="/book?route={{ r.id }}" class="px-4 py-2.5 rounded-xl bg-[#0B192C] hover:bg-slate-800 text-white text-xs font-bold shadow-sm transition-colors flex items-center gap-1.5 whitespace-nowrap">
                             <span>Reserve</span>
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                         </a>
                     </div>
-
                 </div>
             </div>
             {% endfor %}
@@ -538,17 +274,17 @@
 </section>
 
 <!-- ======================================================== -->
-<!-- 4. INTERACTIVE 3D FLAGSHIP VESSEL SHOWCASE & BLUEPRINT  -->
+<!-- 4. FLAGSHIP VESSEL SHOWCASE & BLUEPRINT                  -->
 <!-- ======================================================== -->
 {% include "components/vessel_showcase.html" %}
 
 <!-- ============================================== -->
 <!-- 5. VIP BOARDING 3-STEP VISUAL TIMELINE         -->
 <!-- ============================================== -->
-<section id="how-it-works" class="py-16 sm:py-20 bg-white border-t border-slate-900/5">
+<section id="how-it-works" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="max-w-2xl mb-12">
+
+        <div class="max-w-2xl mb-10 sm:mb-12">
             <span class="text-xs uppercase font-extrabold tracking-wider text-[#0284C7] block mb-1">
                 Zero Friction Travel
             </span>
@@ -560,14 +296,13 @@
             </p>
         </div>
 
-        <!-- Minimalist 3-Step Timeline Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
-            
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+
             <!-- Step 1 -->
-            <div class="bg-white rounded-2xl p-7 shadow-[0_8px_30px_rgb(0,0,0,0.06)] ring-1 ring-slate-900/5 relative flex flex-col justify-between">
+            <div class="bg-[#F8FAFC] rounded-2xl p-6 sm:p-7 border border-slate-200/80 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="w-9 h-9 rounded-xl bg-sky-50 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
+                        <span class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
                             01
                         </span>
                         <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Arrival</span>
@@ -575,21 +310,21 @@
                     <h3 class="font-bold text-base text-[#0B192C] font-display mb-2">
                         Arrive at Gate No. 5 (Opp. Taj Mahal Palace)
                     </h3>
-                    <p class="text-xs text-slate-500 leading-relaxed">
+                    <p class="text-xs text-slate-600 leading-relaxed">
                         Skip crowded public ferry lines. Our ground crew welcomes your party at Jetty No. 5, assists with your luggage, and escorts you directly to the water.
                     </p>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-[11px] text-slate-600 font-medium">
-                    <span class="text-emerald-600">✓</span>
+                <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-2 text-[11px] text-slate-700 font-medium">
+                    <span class="text-emerald-600 font-bold">✓</span>
                     <span>Direct Jetty Escort</span>
                 </div>
             </div>
 
             <!-- Step 2 -->
-            <div class="bg-white rounded-2xl p-7 shadow-[0_8px_30px_rgb(0,0,0,0.06)] ring-1 ring-slate-900/5 relative flex flex-col justify-between">
+            <div class="bg-[#F8FAFC] rounded-2xl p-6 sm:p-7 border border-slate-200/80 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="w-9 h-9 rounded-xl bg-sky-50 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
+                        <span class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
                             02
                         </span>
                         <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Embarkation</span>
@@ -597,34 +332,34 @@
                     <h3 class="font-bold text-base text-[#0B192C] font-display mb-2">
                         Board in 2 Minutes
                     </h3>
-                    <p class="text-xs text-slate-500 leading-relaxed">
+                    <p class="text-xs text-slate-600 leading-relaxed">
                         Step straight onto your private twin-engine speedboat on your exact reserved schedule. Safety vests fitted instantly by certified skippers.
                     </p>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-[11px] text-slate-600 font-medium">
-                    <span class="text-emerald-600">✓</span>
+                <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-2 text-[11px] text-slate-700 font-medium">
+                    <span class="text-emerald-600 font-bold">✓</span>
                     <span>Coast Guard Life Vests</span>
                 </div>
             </div>
 
             <!-- Step 3 -->
-            <div class="bg-white rounded-2xl p-7 shadow-[0_8px_30px_rgb(0,0,0,0.06)] ring-1 ring-slate-900/5 relative flex flex-col justify-between">
+            <div class="bg-[#F8FAFC] rounded-2xl p-6 sm:p-7 border border-slate-200/80 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="w-9 h-9 rounded-xl bg-sky-50 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
+                        <span class="w-9 h-9 rounded-xl bg-white border border-slate-200 text-[#0284C7] font-extrabold font-display text-sm flex items-center justify-center">
                             03
                         </span>
                         <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Touchdown</span>
                     </div>
                     <h3 class="font-bold text-base text-[#0B192C] font-display mb-2">
-                        Touch Down at Mandwa in 20 Mins
+                        Touch Down at Mandwa in 18–20 Mins
                     </h3>
-                    <p class="text-xs text-slate-500 leading-relaxed">
-                        Glide across calm harbor waters, disembark fresh in Alibaug, and skip 3.5 hours of expressway congestion and toll queues.
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Glide across Mumbai Harbour, disembark fresh in Alibaug, and skip 3.5 hours of expressway congestion and toll queues.
                     </p>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-[11px] text-slate-600 font-medium">
-                    <span class="text-emerald-600">✓</span>
+                <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-2 text-[11px] text-slate-700 font-medium">
+                    <span class="text-emerald-600 font-bold">✓</span>
                     <span>Saves 3+ Hours</span>
                 </div>
             </div>
@@ -635,17 +370,17 @@
 </section>
 
 <!-- ============================================== -->
-<!-- 6. FREQUENTLY ASKED QUESTIONS (FAQ - WIDENED 12-COL GRID) -->
+<!-- 6. FREQUENTLY ASKED QUESTIONS (12-COL GRID)    -->
 <!-- ============================================== -->
-<section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-900/5">
+<section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            
-            <!-- Left Column (lg:col-span-5): Heading & Direct Jetty Desk Card -->
+
+            <!-- Left Column -->
             <div class="lg:col-span-5 space-y-4">
                 <span class="text-xs uppercase font-extrabold tracking-wider text-[#0284C7] block mb-1">
-                    Support & Operations
+                    Support &amp; Operations
                 </span>
                 <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-[#0B192C] tracking-tight leading-tight">
                     Frequently Asked Questions
@@ -655,34 +390,37 @@
                 </p>
 
                 <!-- Direct Jetty No. 5 Desk Support Card -->
-                <div class="bg-[#F8FAFC] border border-slate-200/80 rounded-2xl p-6 mt-6 shadow-sm">
+                <div class="bg-[#F8FAFC] border border-slate-200/80 rounded-2xl p-6 mt-6">
                     <div class="flex items-center gap-3 mb-3">
                         <div class="w-10 h-10 rounded-xl bg-sky-100 text-[#0284C7] flex items-center justify-center font-bold text-lg flex-shrink-0">
-                            ⚓
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v14M5 13H3a9 9 0 0018 0h-2M8 9h8"/>
+                            </svg>
                         </div>
                         <div>
                             <span class="block text-xs font-extrabold text-[#0B192C] font-display">Direct Jetty No. 5 Desk</span>
                             <span class="text-[11px] text-slate-500 font-medium">Opposite The Taj Mahal Palace, Colaba</span>
                         </div>
                     </div>
-                    
+
                     <div class="space-y-2 py-3 border-y border-slate-200/80 text-xs text-slate-600">
-                        <div class="flex items-center justify-between">
+                        <div class="flex items-center justify-between gap-2">
                             <span class="font-medium text-slate-500">Operating Hours:</span>
                             <strong class="text-[#0B192C] font-semibold">Daily: 6:00 AM – 8:00 PM</strong>
                         </div>
-                        <div class="flex items-center justify-between">
+                        <div class="flex items-center justify-between gap-2">
                             <span class="font-medium text-slate-500">Boarding Response:</span>
                             <span class="text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200/60">Within ~5 Mins</span>
                         </div>
-                        <div class="flex items-center justify-between">
+                        <div class="flex items-center justify-between gap-2">
                             <span class="font-medium text-slate-500">Harbour Sea State:</span>
                             <span class="text-sky-700 font-semibold">Calm / Open</span>
                         </div>
                     </div>
 
                     <div class="pt-4">
-                        <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20have%20a%20question%20about%20Jetty%20No.%205%20boarding." target="_blank" class="w-full bg-[#0B192C] hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 active:scale-[0.98] transition-all shadow-sm">
+                        <a href="https://wa.me/{{ whatsapp_phone }}?text=Hi%20Captain's%20Choice!%20I%20have%20a%20question%20about%20Jetty%20No.%205%20boarding." target="_blank" rel="noopener noreferrer" class="w-full bg-[#0B192C] hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-colors shadow-sm">
                             <span>Chat with Dock Master</span>
                             <span>→</span>
                         </a>
@@ -690,62 +428,62 @@
                 </div>
             </div>
 
-            <!-- Right Column (lg:col-span-7): Expandable FAQ Accordion Cards -->
+            <!-- Right Column: FAQ Accordions -->
             <div class="lg:col-span-7 space-y-3.5">
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all" open>
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group" open>
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>Where do we board the private speedboat in Mumbai?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         All our private charters depart strictly from <strong>Jetty No. 5</strong> at Apollo Bandar, directly opposite the grand sea entrance of The Taj Mahal Palace hotel in Colaba. Our dock master welcomes your party upon arrival, coordinates your luggage, and escorts you directly to the boarding pontoon.
                     </p>
                 </details>
 
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all">
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group">
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>How much luggage can our group bring onboard?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         Our flagship Speedster 24 features a dedicated watertight aft luggage bay designed to hold up to 1 medium trolley suitcase per guest plus standard soft duffels or hand backpacks (suitable for 6–8 passengers). For oversized sports equipment, golf kits, or pet travel, please notify our desk beforehand on WhatsApp.
                     </p>
                 </details>
 
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all">
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group">
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>How long is the crossing from Gateway to Mandwa (Alibaug)?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         Powered by twin Yamaha 200HP 4-stroke outboards and cruising at 32–38 knots, the 14-kilometer crossing between Jetty No. 5 and Mandwa Jetty takes approximately <strong>18 to 20 minutes</strong> in typical sea conditions—saving over 3 hours compared to road traffic via the Mumbai-Pune/Goa highway.
                     </p>
                 </details>
 
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all">
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group">
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>How does the Razorpay deposit and payment confirmation work?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         To lock in your requested time slot, boat, and skipper, a secure advance booking deposit of ₹2,000 is processed through Razorpay (UPI, Google Pay, Net Banking, or Credit/Debit Cards). Instant digital booking passes and boarding coordinates are issued immediately, and the remaining charter balance is payable at the jetty upon boarding.
                     </p>
                 </details>
 
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all">
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group">
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>What safety equipment is provided onboard?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         Passenger safety is our highest maritime priority. Every passenger is fitted with an Indian Coast Guard and ISO-certified life jacket before departure. Our vessel carries Garmin GPS chartplotters, VHF marine radios, twin-engine redundancy, first-aid medical kits, and is helmed by seasoned local mariners with over 15 years navigating Mumbai Harbour.
                     </p>
                 </details>
 
-                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 group transition-all">
-                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between list-none">
+                <details class="bg-[#F8FAFC] rounded-2xl border border-slate-200/90 p-5 sm:p-6 group">
+                    <summary class="font-bold text-sm sm:text-base text-[#0B192C] cursor-pointer flex items-center justify-between gap-3 list-none">
                         <span>Can we arrange custom timings, return pickups, or sundowners?</span>
-                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform ml-2">▼</span>
+                        <span class="text-slate-400 group-open:rotate-180 group-open:text-[#0284C7] transition-transform flex-shrink-0 text-xs">▼</span>
                     </summary>
                     <p class="text-xs sm:text-sm text-slate-600 mt-3.5 leading-relaxed border-t border-slate-200/60 pt-3">
                         Yes! Because our speedboat is 100% private charter, we depart on your custom schedule between 6:00 AM and 8:00 PM. We also arrange evening sunset cruises in Mumbai Harbour, Elephanta Island heritage day-trips, and late-afternoon return pickups from Mandwa back to Gateway.
@@ -757,46 +495,4 @@
 
     </div>
 </section>
-
-<!-- ============================================== -->
-<!-- 8. JAVASCRIPT: INTERACTIVE FARE CHECKER LOGIC  -->
-<!-- ============================================== -->
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-        // Transparent route fares for Flagship Speedster 24
-        const fareMatrix = {
-            "gateway-mandwa": { price: 6500, boatId: "speedboat-yamaha-8", perGuest: "Approx. ₹1,080 per guest for 6 guests (Up to 8 allowed)." },
-            "gateway-elephanta": { price: 7500, boatId: "speedboat-yamaha-8", perGuest: "Approx. ₹1,250 per guest for 6 guests (Up to 8 allowed)." },
-            "mumbai-harbour-cruise": { price: 4500, boatId: "speedboat-yamaha-8", perGuest: "Approx. ₹750 per guest for 6 guests (Up to 8 allowed)." }
-        };
-
-        let selectedRoute = "gateway-mandwa";
-
-        const routePills = document.querySelectorAll("#heroRoutePills button");
-        const priceDisplay = document.getElementById("heroEstimatedPrice");
-        const helperDisplay = document.getElementById("heroPerGuestHelper");
-        const checkSlotsBtn = document.getElementById("heroCheckSlotsBtn");
-
-        function updateQuote() {
-            const data = fareMatrix[selectedRoute] || fareMatrix["gateway-mandwa"];
-            if (priceDisplay) priceDisplay.textContent = "₹" + data.price.toLocaleString("en-IN");
-            if (helperDisplay) helperDisplay.textContent = data.perGuest;
-            if (checkSlotsBtn) {
-                checkSlotsBtn.href = `/book?route=${selectedRoute}&boat=${data.boatId}`;
-            }
-        }
-
-        routePills.forEach(btn => {
-            btn.addEventListener("click", () => {
-                routePills.forEach(b => b.classList.remove("active"));
-                btn.classList.add("active");
-                selectedRoute = btn.getAttribute("data-route");
-                updateQuote();
-            });
-        });
-
-        // Initialize quote
-        updateQuote();
-    });
-</script>
 {% endblock %}

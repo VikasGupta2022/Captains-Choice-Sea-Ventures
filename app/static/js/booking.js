@@ -234,6 +234,12 @@ document.addEventListener("DOMContentLoaded", () => {
                         }
                     };
 
+                    if (typeof Razorpay === "undefined") {
+                        alert("Secure checkout could not load on this network. Please confirm your booking via our WhatsApp Desk (+91 7506920614).");
+                        resetPayButton();
+                        return;
+                    }
+
                     const rzp = new Razorpay(options);
                     rzp.on("payment.failed", function (response) {
                         alert(`Payment Failed: ${response.error.description}`);
