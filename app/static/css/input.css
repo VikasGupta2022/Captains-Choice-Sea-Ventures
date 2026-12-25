@@ -36,9 +36,13 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-    background-color: #f8fafc;
+    background-color: #fafaf8;
     color: #0f172a;
     -webkit-tap-highlight-color: transparent;
   }
@@ -51,6 +55,55 @@
     font-family: "Outfit", system-ui, -apple-system, sans-serif;
     letter-spacing: -0.025em;
   }
+}
+
+/* Full-bleed Hero Story Carousel */
+.hero-carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-slide {
+  min-width: 100%;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.hero-slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.045);
+  transition: transform 6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-slide.is-active .hero-slide-img {
+  transform: scale(1);
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(11, 25, 44, 0.16);
+  transition: width 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.hero-dot:hover {
+  background-color: rgba(255, 255, 255, 0.88);
+}
+
+.hero-dot.is-active {
+  width: 28px;
+  background-color: #ffffff;
+  border-color: rgba(11, 25, 44, 0.1);
 }
 
 /* Subtle vessel float in flagship showcase */
@@ -67,10 +120,10 @@
   animation: vesselFloat 6s ease-in-out infinite;
 }
 
-/* Slow, refined shoreline wave shimmer */
+/* Slow refined shoreline wave shimmer */
 @keyframes shorelineBreath {
   0%, 100% {
-    opacity: 0.7;
+    opacity: 0.72;
   }
   50% {
     opacity: 1;
@@ -81,37 +134,12 @@
   animation: shorelineBreath 7s ease-in-out infinite;
 }
 
-/* Route Selector Pills (Quick Charter Quote) */
-.route-pill {
-  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-}
-.route-pill.active {
-  background-color: #0b192c;
-  color: #ffffff;
-  border-color: #0b192c;
-  box-shadow: 0 2px 6px rgba(11, 25, 44, 0.14);
-}
-.route-pill.active:hover {
-  background-color: #0b192c;
-  color: #ffffff;
-  border-color: #0b192c;
-}
-.route-pill:not(.active) {
-  background-color: #ffffff;
-  color: #334155;
-  border-color: #e2e8f0;
-}
-.route-pill:not(.active):hover {
-  background-color: #f1f5f9;
-  color: #0b192c;
-  border-color: #cbd5e1;
-}
-
-/* Editorial split hero photography subtle hover sheen */
-.hero-photo-frame img {
-  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-}
 @media (prefers-reduced-motion: reduce) {
+  .hero-carousel-track,
+  .hero-slide-img,
+  .hero-dot {
+    transition: none !important;
+  }
   .animate-vessel-float,
   .animate-shoreline,
   .animate-ping,
@@ -120,7 +148,13 @@
   }
 }
 
-/* Crisp details marker reset */
+/* Crisp details summary reset */
 details > summary::-webkit-details-marker {
   display: none;
+}
+
+/* Refined FAQ plus/minus icon rotation */
+details[open] .faq-plus {
+  transform: rotate(45deg);
+  color: #0284c7;
 }

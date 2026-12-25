@@ -9,9 +9,9 @@
       "description": "Fastest and most popular transfer to Alibaug. Avoid 3 hours of highway traffic and arrive in style.",
       "distance_km": 14,
       "base_fare": 6500,
-      "badge": "⚡ Bestseller • 20 Mins",
+      "badge": "Bestseller • 18–20 Mins",
       "vessel_type": "Private Boat • Up to 8 Guests",
-      "specs": ["⚡ Twin-Engine", "👥 Max 6–8 Pax", "🧳 Luggage Included"],
+      "specs": ["Twin-Engine", "Max 6–8 Pax", "Luggage Included"],
       "image": "/static/images/route-mandwa.jpg"
     },
     {
@@ -23,9 +23,9 @@
       "description": "Return transfer back to Mumbai city after your weekend or day trip in Alibaug.",
       "distance_km": 14,
       "base_fare": 6500,
-      "badge": "⚡ Express Return",
+      "badge": "Express Return",
       "vessel_type": "Private Boat • Up to 8 Guests",
-      "specs": ["⚡ Twin-Engine", "👥 Max 6–8 Pax", "🧳 Luggage Included"],
+      "specs": ["Twin-Engine", "Max 6–8 Pax", "Luggage Included"],
       "image": "/static/images/route-return.jpg"
     },
     {
@@ -39,7 +39,7 @@
       "base_fare": 7500,
       "badge": "🏛️ Heritage Tour",
       "vessel_type": "Private Boat • Up to 12 Guests",
-      "specs": ["⚡ Twin-Engine", "👥 Max 12 Pax", "🏛️ Wait Time Included"],
+      "specs": ["Twin-Engine", "Max 12 Pax", "Wait Time Included"],
       "image": "/static/images/route-elephanta.jpg"
     },
     {
@@ -53,7 +53,7 @@
       "base_fare": 4500,
       "badge": "🌅 Golden Hour Special",
       "vessel_type": "Private Boat • Up to 12 Guests",
-      "specs": ["🌅 Golden Hour", "👥 Up to 12 Pax", "🎵 Sound System"],
+      "specs": ["Golden Hour", "Up to 12 Pax", "Sound System"],
       "image": "/static/images/route-cruise.jpg"
     }
   ],

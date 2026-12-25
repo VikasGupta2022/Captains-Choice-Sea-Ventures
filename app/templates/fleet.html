@@ -1,37 +1,33 @@
 {% extends "base.html" %}
 
-{% block title %}Our Speedboat — Speedster 24 Twin-Yamaha Blueprint & Specifications{% endblock %}
+{% block title %}Our Vessel — Speedster 24 Twin-Yamaha Blueprint &amp; Specifications{% endblock %}
 
 {% block content %}
-<!-- Light Maritime Header -->
-<section class="bg-white py-12 border-b border-slate-900/5">
+<!-- Clean Editorial Header -->
+<section class="bg-white py-12 sm:py-16 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div class="max-w-2xl">
-                <span class="text-xs uppercase font-extrabold tracking-wider text-[#0284C7] block mb-1">
-                    Flagship Engineering & Deck Architecture
+                <span class="text-[11px] uppercase font-semibold tracking-[0.2em] text-[#0284C7] block mb-2">
+                    Flagship Vessel &amp; Deck Architecture
                 </span>
                 <h1 class="text-3xl sm:text-4xl font-extrabold font-display text-[#0B192C] tracking-tight">
                     Speedster 24 Twin-Yamaha Express
                 </h1>
-                <p class="text-slate-500 text-xs sm:text-sm mt-1.5 leading-relaxed">
-                    Stationed permanently at <strong class="text-slate-900">Jetty No. 5, Gateway of India</strong> for private transfers to Mandwa (Alibaug), Elephanta Island heritage charters, and harbour sunset cruises.
+                <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed">
+                    Stationed permanently at <strong class="text-[#0B192C]">Jetty No. 5, Gateway of India</strong> for private transfers to Mandwa (Alibaug), Elephanta Island heritage charters, and harbour sunset cruises.
                 </p>
             </div>
 
-            <!-- Top Filter / Quick Badges Bar (Full Width Symmetrical Layout) -->
             <div class="flex flex-wrap items-center gap-2 self-start lg:self-auto flex-shrink-0">
-                <span class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#0B192C] text-white shadow-sm flex items-center gap-1.5">
-                    <span>⚡ Twin Yamaha 200HP Outboards</span>
+                <span class="px-3.5 py-2 rounded-full text-xs font-semibold bg-[#0B192C] text-white">
+                    Twin Yamaha 200HP
                 </span>
-                <span class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-100 text-slate-700">
-                    ⏱️ 18-20 Mins Mandwa Crossing
+                <span class="px-3.5 py-2 rounded-full text-xs font-medium bg-[#FAFAF8] border border-slate-200 text-slate-700">
+                    18–20 Mins Crossing
                 </span>
-                <span class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-100 text-slate-700">
-                    👥 Up to 8 Guests + Crew
-                </span>
-                <span class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-100 text-slate-700">
-                    🏛️ Jetty No. 5 (Apollo Bandar)
+                <span class="px-3.5 py-2 rounded-full text-xs font-medium bg-[#FAFAF8] border border-slate-200 text-slate-700">
+                    Up to 8 Guests + Crew
                 </span>
             </div>
         </div>
@@ -39,34 +35,40 @@
 </section>
 
 <!-- Interactive Flagship Vessel Showcase & Blueprint Stage -->
-<div class="bg-[#F8FAFC]">
+<div class="bg-[#FAFAF8]">
     {% set hide_vessel_header = true %}
     {% include "components/vessel_showcase.html" %}
 </div>
 
-<!-- Additional Engineering & Safety Credentials -->
-<section class="py-12 bg-white border-t border-slate-900/5">
+<!-- Certification Standards -->
+<section class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mb-8">
-            <span class="text-xs uppercase font-extrabold tracking-wider text-[#0284C7] block mb-1">Maritime Safety & Compliance</span>
-            <h2 class="text-xl sm:text-2xl font-extrabold font-display text-[#0B192C]">Rigorous Certification Standards</h2>
+        <div class="max-w-2xl mb-10">
+            <span class="text-[11px] uppercase font-semibold tracking-[0.2em] text-[#0284C7] block mb-2">Maritime Safety &amp; Compliance</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold font-display text-[#0B192C]">Rigorous Certification Standards</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <div class="w-10 h-10 rounded-xl bg-sky-100 text-[#0284C7] flex items-center justify-center font-bold text-lg mb-3">🛡️</div>
-                <h3 class="font-bold text-sm text-[#0B192C] font-display">Coast Guard & Port Trust Certified</h3>
-                <p class="text-xs text-slate-500 mt-1 leading-relaxed">Fully surveyed and licensed for passenger transfer operations in Mumbai Harbour and coastal Raigad waters.</p>
+            <div class="p-6 sm:p-7 rounded-2xl bg-[#FAFAF8] border border-slate-200/80 space-y-3">
+                <div class="w-10 h-10 rounded-full bg-white border border-slate-200 text-[#0284C7] flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.5-3 8.2-7 9-4-.8-7-4.5-7-9V7l7-4z"/></svg>
+                </div>
+                <h3 class="font-bold text-base text-[#0B192C] font-display">Coast Guard &amp; Port Trust Certified</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Fully surveyed and licensed for passenger transfer operations in Mumbai Harbour and coastal Raigad waters.</p>
             </div>
-            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-lg mb-3">🦺</div>
-                <h3 class="font-bold text-sm text-[#0B192C] font-display">ISO-Certified Life Vests & Medical Kit</h3>
-                <p class="text-xs text-slate-500 mt-1 leading-relaxed">Dedicated adult and child life jackets onboard for all passengers, plus first aid and waterproof emergency beacon.</p>
+            <div class="p-6 sm:p-7 rounded-2xl bg-[#FAFAF8] border border-slate-200/80 space-y-3">
+                <div class="w-10 h-10 rounded-full bg-white border border-slate-200 text-[#B45309] flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="font-bold text-base text-[#0B192C] font-display">ISO Life Vests &amp; Medical Kit</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Dedicated adult and child life jackets onboard for all passengers, plus first aid and waterproof emergency beacon.</p>
             </div>
-            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
-                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-lg mb-3">🧭</div>
-                <h3 class="font-bold text-sm text-[#0B192C] font-display">Veteran Master Mariner Crew</h3>
-                <p class="text-xs text-slate-500 mt-1 leading-relaxed">Captained by licensed local mariners with over 15 years navigating Gateway, Elephanta channels, and Mandwa sandbars.</p>
+            <div class="p-6 sm:p-7 rounded-2xl bg-[#FAFAF8] border border-slate-200/80 space-y-3">
+                <div class="w-10 h-10 rounded-full bg-white border border-slate-200 text-emerald-700 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M14.5 9.5l-2 5-5 2 2-5 5-2z"/></svg>
+                </div>
+                <h3 class="font-bold text-base text-[#0B192C] font-display">Veteran Master Mariner Crew</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Captained by licensed local mariners with over 15 years navigating Gateway, Elephanta channels, and Mandwa sandbars.</p>
             </div>
         </div>
     </div>
